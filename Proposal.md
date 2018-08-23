@@ -1,7 +1,7 @@
 # Introduction
 What is your project and what are you trying to achieve by the end of the semester.
 
-# Domain/Problem Space
+# Domain / Problem Space
 Identify and describe the domain will you be working in and the problem space will you be exploring. Support and illustrate your description with sources and insights from the combined domain research and any relevant additional sources.
 
 # Design Opportunity / Concept
