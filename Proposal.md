@@ -31,6 +31,10 @@ For a more extensive overview of research in this domain, please [visit this pag
 
 # Design Opportunity / Concept
 
+<p align="justify">
+From the above background research emerged two strong themes that can benefit from further design investigation: (i) "shared memory" as a locus of interaction between carer and 'caree', and (ii) "appreciating the present" as a concept to help ground the patient and carer relationship. Further, our design interest straddles the nexus between carer and 'caree', as with any design solution requiring a way to bridge the relationship between the two parties and foster positive emotional engagement and connection. Thus, we have identified that our primary user will be carers, specifically, informal or home carers who are placed in the position of caring for loved ones. Through assisting and helping carers we believe that we are best positioned to helps solve the issues of negative emotional and psychological experiences of both the carer and 'caree', as only by helping the carer can we indirectly assist the 'caree'.
+</p>
+
 ### Potential Forms
 
 ##### Positive design intervention: Ambient memory space
