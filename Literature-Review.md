@@ -65,7 +65,7 @@ This is the summary of background research into the domain of "People with Demen
 * If applicable, what are some misconceptions that you think people do not understand about dementia and their support systems?   
 
 ### Summary of findings
-* Three responses so far:
+Three responses so far:
 * One participant (P01) was the twin brother of a woman with dementia who now lives in residential care, acting as part of her emotional support network and visiting weekly. He has now come to terms with the changes to her cognition and is now emotionally present when he is with her and can appreciate their relationship, but says her immediate family has retreated which frustrates him.
 * One participant (P02) was a nurse with experience caring for PwD in hospital environments and finds it hard to see families retreat from PwD due to misunderstanding, fear and feelings of frustration. She feels that from a healthcare perpsective, PwD need better systems in place to help them communicate their needs to those around them.
 * One participant (P03) was the grandson of a person with dementia in residential care, visiting on an infrequent basis and appreciating learning from his grandfather but also feels that he is not the person he once knew which saddens him.
