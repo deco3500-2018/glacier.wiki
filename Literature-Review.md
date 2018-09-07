@@ -91,5 +91,5 @@ Three responses were obtained so far. These respondents are:
 
 <p align="center"><img src="http://drive.google.com/uc?export=view&id=1L_S6lEGt0GfOwYZ06AkqgbQuAz4MQ7N0" alt="affinity diagram of user disposition and sentiments"><br /> <strong>Figure 2. Affinity diagram of user sentiments</strong> </p>
 
-More findings with regards to our other survey questions can be accessed through our [survey results spreadsheet](https://docs.google.com/spreadsheets/d/1P-AH3smge4ejMzOik4uBVm_l7pAzpJ4mqVkQVm9hLew/edit?usp=sharing) We intend to gather more responses and then proceed with analysis.
+More findings with regards to our other survey questions can be accessed through our [survey results spreadsheet](https://docs.google.com/spreadsheets/d/1P-AH3smge4ejMzOik4uBVm_l7pAzpJ4mqVkQVm9hLew/edit?usp=sharing). We intend to gather more responses and then proceed with in-depth analysis.
 
