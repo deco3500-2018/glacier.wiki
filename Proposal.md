@@ -121,11 +121,12 @@ Through this project, I hope to explore human-centred design and value-centred d
      - Risky to let people develop their chosen skills, due to the short time frame, but therein lies the opportunity to make sure everyone is empowered and make sure everyone is on the same page
      - Risky to choose to design around easing the problems of carers, as it could be a wicked problem, but therein lies the opportunity to document failures from technology probes, and practice user-centred design to attempt to create something to benefit society
   ### Responses - how others might respond to the project
-     - Dementia patients might feel that we are excluding them from the design process
-     - Dementia carers might feel that there issues are not as important as those they are caring for
-     - Dementia carers might be time poor and thus unable to fully engage with the project
+     - Potential stakeholder issues:
+      * Dementia patients might feel that we are excluding them from the design process
+      * Dementia carers might feel that there issues are not as important as those they are caring for
+      * Dementia carers might be time poor and thus unable to fully engage with the project
      - What do dementia carer participants get out of it?
-     - Invite any participants to the showcase, involve them in the process, make them feel valued
+      * Invite any participants to the showcase, involve them in the process, make them feel valued
   ### Effectiveness - how effective is the project 
      - Our plan of work is efficient
      - Don’t skim over user needs stage 
