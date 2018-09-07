@@ -27,7 +27,7 @@ As many carers are related or close to the person, and because of the person's c
 As a result of their role, informal carers face two significant issues– physical and emotional stress caused by performing their role, and emotional strains born out of the changing ways they must interact and relate to their 'caree'. 
 </p>
 
-For a more extensive overview of research in this domain, go [here](https://github.com/deco3500-2018/glacier/wiki/Literature-Review)
+For a more extensive overview of research in this domain, [visit this page](https://github.com/deco3500-2018/glacier/wiki/Literature-Review)
 
 # Design Opportunity / Concept
 * Outline the specific design opportunity you have chosen to explore and the rationale behind it. Support and illustrate your description with sources and insights from the combined domain research and any relevant additional sources. 
@@ -36,12 +36,8 @@ For a more extensive overview of research in this domain, go [here](https://gith
 * Connect your concept with select key papers from Domain Research.
 
 # Plan of Work
-* Identify and describe the work to be done in order to achieve the project aims. This description should break the project into phases and should identify and describe the methods and approaches to be used for each. Draw upon the domain research work to identify suitable methods for further investigations & evaluations. A possible breakdown for
-phases might be:
-  * Initial Requirements & Design (Week 8)
-  * Prototype & Evaluation (Week 10)
-  * Iteration & Evaluation (Week 11 & 12)
-  * Final Prototype (Week 13)
+<img src="http://drive.google.com/uc?export=view&id=1WU5ZbAMCfSXJTqnJLjrB_iH518zzn6Nz" alt="Plan of work - week 1-9" align="center">
+<img src="http://drive.google.com/uc?export=view&id=1fqQZupMQWS_-aLN4MtZQyx2UH8bBbpIC" alt="Plan of work - week 10-13" align="right">
 
 ***
 # Team Glacier <img src="http://drive.google.com/uc?export=view&id=12sjlZ6w9ZnHw1xcyiO0GUscfp7qK94o8" height="90" alt="Team Glacier Logo" align="right">
