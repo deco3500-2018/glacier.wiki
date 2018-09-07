@@ -27,7 +27,7 @@ As many carers are related or close to the person, and because of the person's c
 As a result of their role, informal carers face two significant issues– physical and emotional stress caused by performing their role, and emotional strains born out of the changing ways they must interact and relate to their 'caree'. 
 </p>
 
-For a more extensive overview of research in this domain, please [visit this page](https://github.com/deco3500-2018/glacier/wiki/Literature-Review).
+For a more extensive overview of research in this domain and some preliminary insights on our user research, please [visit this page](https://github.com/deco3500-2018/glacier/wiki/Literature-Review).
 
 # Design Opportunity / Concept
 
