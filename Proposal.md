@@ -14,13 +14,18 @@ The project entails the (co-)designing of a system to support the psychosocial n
 <p align="center"><img src="http://drive.google.com/uc?export=view&id=1kSXA206aIkEQl61oy48nFHyT-4Mhff6T" height="250" alt="Primary, secondary, tertiary,Stakeholders"><br /> <strong>Figure 1. Stakeholder identification</strong> </p>
 
 # Domain 
-<p>People with dementia suffer a variety of neurological diseases which affect the functioning capacity of the brain — this extends to the decline of cognitive, behavioural and fine-motor skills, as well as short and long term memory loss (Dementia Australia, 2018). In Australia, ninety-one percent of people with dementia living in the community are supported in some way by informal carers, and twenty-two percent of these people depend solely on informal care (Alzheimer's Australia, 2015). There are more than 200,000 informal carers in Australia – people who support those with dementia in a non-professional capacity – and are mostly made up of close friends and family members (Alzheimer's Australia). 
-<p>Recent studies have found that thirty-one percent of carers report that this support role has negatively impacted their physical health and caused great degrees of stress (Alzheimer's Australia). One study by Singleton, Mukadam, Livingston & Sommerlad (2017) found that carers often felt unable to provide the level of support people with dementia need for simple activities outside the house and often felt the need to obscure their stress, the result of caring responsibilities, and lack of their own socialisation.
-<p>As many carers are related or close to the person, and because of the person's condition, the relationship dynamics shift, often traumatically reversing roles, and results in manifestations of grief in the carer for what was (Gillies 2011, p 657). Additionally, as the PwD spends more time indoors and secluded from society, there is often extended contact between carer and person (Brorsson, Öhman, Lundberg & Nygård 2011, p 592). This can at times result in negative interactions and miscommunication resulting from frustration (Gillies 2011, p 666).
-Could potentially include technology things here ? 
-<p>As a result of their role, informal carers face two significant issues – physical and emotional stress caused by performing their role, and emotional strains born of the changing ways they must interact and relate to their caree. 
-
-
+<p align="justify">
+PwD suffer a variety of neurological diseases which affects the functioning capacity of the brain — this extends to the decline of cognitive, behavioural and fine-motor skills, as well as short- and long-term memory loss (Dementia Australia, 2018). In Australia, ninety-one percent of PwD living in the community are supported in some way by informal carers, and twenty-two percent of these people depend solely on informal care (Alzheimer's Australia, 2015). There are more than 200,000 informal carers in Australia– people who support those with dementia in a non-professional capacity– and comprise mostly of close friends and family members (Alzheimer's Australia, 2015). 
+</p>
+<p align="justify">
+Recent studies have found that thirty-one percent of carers report that this support role has negatively impacted their physical health and has caused great degrees of stress (Alzheimer's Australia). One study by Singleton, Mukadam, Livingston & Sommerlad (2017) found that carers often felt unable to provide the level of support required by PwD for simple activities outside the house, and often felt the need to obscure their stress arising from their caregiver responsibilities and the lack of their own time for socialisation.
+</p>
+<p align="justify">
+As many carers are related or close to the person, and because of the person's condition, the relationship dynamics shift, often traumatically reversing roles, and results in manifestations of grief in the carer for what was (Gillies, 2011, p. 657). Additionally, as the PwD spends more time indoors and become secluded from society, there is often extended contact between carer and person (Brorsson, Öhman, Lundberg & Nygård, 2011, p. 592). This can at times result in negative interactions and miscommunication resulting from frustration (Gillies, 2011, p. 666).
+</p>
+<p align="justify">
+As a result of their role, informal carers face two significant issues– physical and emotional stress caused by performing their role, and emotional strains born out of the changing ways they must interact and relate to their 'caree'. 
+</p>
 
 # Design Opportunity / Concept
 * Outline the specific design opportunity you have chosen to explore and the rationale behind it. Support and illustrate your description with sources and insights from the combined domain research and any relevant additional sources. 
@@ -80,7 +85,7 @@ Through this project, I hope to explore human-centred design and value-centred d
 ***
 
 # SCORE Analysis
-The team should provide a SCORE analysis of the project and team. In conducting the analysis, you should be answering the question “What do we need to have this project succeed?” and should consider:
+
   ### Strengths within the team
      - Access to postgraduate/ mature student life experiences
      - Access to peers for user research and design knowledge
