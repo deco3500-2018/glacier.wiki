@@ -3,8 +3,6 @@
 This is the summary of background research into the domain of PwD and the social sub-system. It provides an extensive look at PwD, their carers, technologies used in this space, and previous efforts in designing in this space. It also includes preliminary user research. This research has and will continue to inform our domain identity and our design opportunities.  
 </p>
 
-# Review
-
 ### Background survey
 <p align="justify">
 Globally, more than forty seven million people are known to be living with dementia (Boessen, Verwey, Duymelinck & Rossum, 2017, p. 1). Dementia, as an umbrella term for a host of neurodegenerative diseases, has gained increased awareness over the past decade following the sharp increase in the number of dementia diagnosis (Dementia Australia, 2018). It was predicted that by 2025, the number of people living with dementia in Australia will surpass the 536,000 mark (Dementia Australia, 2018). Our domain research explores the breadth and depth of experiences for both ‘caree’ and carer. We recognise the growing body of literature documenting the different experiences of younger PwD, or younger onset dementia, whose demographic often sits outside the scope of much of the findings below (Bell & Leong, 2017). As such, our research provides coverage on the experiences of PwD, carers and support networks, existing technological solutions for both PwD and carers , as well as papers on appropriate design methodologies.
