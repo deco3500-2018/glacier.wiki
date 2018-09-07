@@ -87,13 +87,13 @@ In terms of what I hope to achieve, I would like to work more on my abilities to
 
 ### Tiril Merethe Solberg | @tmsolber
 <p align="justify">
-My strengths would be programming and developing. I have some experience with multiple languages, and multiple types of development, for example web, microcontrollers, and databases.
+My strengths would be programming and developing. I have some experience with multiple languages, and multiple types of development, for example web, micro-controllers, and databases. In school we have learned Java, Python, JavaScript etc, and I am looking forward to learn more and expand my knowledge. 
 </p>
 <p align="justify">
-My weaknesses would be writing and understanding of literature reviews and analysis. I do not have much experience with in that field, and my writing is very much something i need to work on but not something i enjoy doing. I also have  weakness of needing some time to learn new things. 
+My weaknesses would be writing and understanding of literature reviews and analysis. I do not have much experience in that field, and my writing is very much something I need to work on. I also need some time when learning new things, which can be a problem for me.  
 </p>
 <p align="justify">
-What I hope to achieve is a somewhat working prototype.
+What I hope to achieve is a somewhat working prototype, and expanded knowledge regarding reading research papers and picking out the most necessary information. I also hope we succeed as a group, and that our collaboration and communication will go well. 
 </p><br />
 
 ### Gladys Chua | @gladyschua
