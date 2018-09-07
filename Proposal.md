@@ -27,6 +27,8 @@ As many carers are related or close to the person, and because of the person's c
 As a result of their role, informal carers face two significant issues– physical and emotional stress caused by performing their role, and emotional strains born out of the changing ways they must interact and relate to their 'caree'. 
 </p>
 
+For a more extensive overview of research in this domain, go [here](https://github.com/deco3500-2018/glacier/wiki/Literature-Review)
+
 # Design Opportunity / Concept
 * Outline the specific design opportunity you have chosen to explore and the rationale behind it. Support and illustrate your description with sources and insights from the combined domain research and any relevant additional sources. 
 * Define the project aims and audience and identify how your idea is different from and/or improves upon other current offerings.
