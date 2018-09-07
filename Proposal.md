@@ -1,5 +1,17 @@
 # Introduction
-What is your project and what are you trying to achieve by the end of the semester.
+<p align="justify">
+The project aims to investigate the role of technology in supporting the interactions people with dementia (PwD) have, and in particular, their interactions with carers, by directly considering the psychosocial needs of their carers. With the shared understanding of perceiving the model of context as an emergent feature of the “everyday, cultural, common-sense understandings of the nature of the social world” (Dourish, 2004), we are focusing our domain research on understanding the implications of dementia, as well as the everyday activities of the social sub-system as “it brings to our attention a set of problems about the ways in which context is conceived of in current design practice” and allows us to appreciate “practice as a dynamic process” (Dourish, 2004). The social sub-system includes the PwD and the support networks (herein understood as the family, friends and other carers that a PwD may rely on in order to provide assistance). Hereinafter, our report identifies people caring for PwD as ‘carers’- a term consistent with that in the literature. In addition, we have coined the term ‘caree’ to identify PwD in an informal care situation, and ‘patients’ to identify PwD only when they are in a clinical setting or environment.
+</p>
+<p align="justify">
+Grounded in phenomenological theory, where agency and interpretation are acknowledged as the central facets of all social action, we seek to understand the evolution of agency and interpretation in the day-to-day activities of our stakeholders (Fig. 1). To support positive interactions in the social sub-system in the Australian community, we argue the need to understand the psychosocial needs of carers. Holland (2008) noted the evolving relationship carers have with the ‘caree’, with most respondents in her study implying a sense of being overwhelmed as they are thrust into a new life-pattern, identity, and grief that had arisen from the realisation that the circumstances have changed and are unlikely to revert to what they were. In general, carers struggle for services, help, and respite, in addition to the daily practicalities and the acquisition of new skills to take on new responsibilities (Holland, 2008). Carers also cited the diminishing self-worth that accompanied withdrawal from the workforce, due to caregiving commitments (Holland, 2008). However, they also reap intangible rewards from the process, knowing that they have made a difference to the lives of someone they cared deeply for (Holland, 2008). 
+</p>
+<p align="justify">
+In line with the Theory of Reasoned Action (Fishbein & Azjen, 2010), Broese van Groenou & De Boer (2016) argued that the intention of a specific behaviour, which in this case is informal care provision, is based on general beliefs, normative beliefs, and perceived constraints. The Informal Care Model (ICM) defined by Broese van Gronenou & De Boer (2016) provides a framework of understanding how we can decipher the (onset of or the evolving nature of) informal caregiving behaviour based on the aforementioned propositions. In particular, focusing on the perceived constraints or barriers to the provisioning of informal care can help design around these issues. Broese van Groenou & De Boer (2016) also predicted an increase in non-kin informal carers in the years ahead, due to current societal trends of higher prevalence of more complex family structure, lower fertility, and longer lives of older generations, thus, prompting a possible opportunity for designing a network support of carers to include people with weak normative solidarity.
+</p>
+<p align="justify">
+The project entails the (co-)designing of a system to support the psychosocial needs of carers of PwD through understanding the evolution of agency and interpretation in the everyday activities of our stakeholders (Fig. 1). By the end of semester, we hope to develop a proof-of-function prototype which addresses this issue of carer’s sense of fulfillment and test this with real carers in the community. 
+</p>
+<p align="center"><img src="http://drive.google.com/uc?export=view&id=1kSXA206aIkEQl61oy48nFHyT-4Mhff6T" height="250" alt="Primary, secondary, tertiary,Stakeholders"><br /> <strong>Figure 1. Stakeholder identification</strong> </p>
 
 # Domain / Problem Space
 Identify and describe the domain will you be working in and the problem space will you be exploring. Support and illustrate your description with sources and insights from the combined domain research and any relevant additional sources.
@@ -18,8 +30,48 @@ phases might be:
   * Iteration & Evaluation (Week 11 & 12)
   * Final Prototype (Week 13)
 
-# Team
-Introduce the members of the team. Each team member should reflect on their strengths and weaknesses and describe what they hope to achieve through working on the project. It is not necessary here to list out skills & capabilities; rather each team member should be considering their aspirations & goals for their learning through the project. It is important to note that a team member’s strengths should not necessarily define their role or duties. This project is a learning opportunity and duties in the team should be assigned on that basis, not on the existing strengths of each person. Every member of the team is expected to contribute to the implementation and development of the prototype.
+***
+# Team Glacier <img src="http://drive.google.com/uc?export=view&id=12sjlZ6w9ZnHw1xcyiO0GUscfp7qK94o8" height="90" alt="Team Glacier Logo" align="right">
+
+### Nathaniel Gaston | @nateGastonUni
+<p align="justify">
+I hope to achieve a better understanding of working in a team environment as a contributor and follower; not as a critical or important leader. I have a tendency to voice my opinions or ideas without considering other possibilities, which can lead to overly focused discussions that are blind to expansion or change. While this tendency is useful for clarifying goals or summing up discussions, it does not lend itself well to the early stages of conceptual design, as personal bias can easily influence my conclusions.
+</p><br />
+
+### India Anderson | @liebeindiana
+<p align="justify">
+My strengths would be my research background and understanding of ethnographic research, literature reviews and analysis. This is something that I have honed over time and throughout my university experience. I also believe that I bring a strong understanding of visual and branding fundamentals (having worked in marketing for 2+ years) and am able to communicate with team members to bring us to a cohesive design solution.
+</p>
+<p align="justify">
+My weaknesses would be that I sometimes take time to warm to change and need time to process new ideas and domains before I can sometimes fully participate in brainstorming and other discussions. This is in large part because I fall back on to my research background, which I find very comfortable, so need to learn to jump straight into brainstorming instead. Another weakness would be that I am not very developed with coding, and I hope to learn much from this course to develop my prototyping skills.
+</p>
+<p align="justify">
+In terms of what I hope to achieve, I would like to work more on my abilities to dive into each design sprint and be more comfortable giving things a go early on. Supporting my team mates and encouraging us all to work towards a successful design solution will be my biggest goal this semester, as well as truly developing and diversifying my programming 
+</p><br />
+
+### Tiril Merethe Solberg | @tmsolber
+<p align="justify">
+My strengths would be programming and developing. I have some experience with multiple languages, and multiple types of development, for example web, microcontrollers, and databases.
+</p>
+<p align="justify">
+My weaknesses would be writing and understanding of literature reviews and analysis. I do not have much experience with in that field, and my writing is very much something i need to work on but not something i enjoy doing. I also have  weakness of needing some time to learn new things. 
+</p>
+<p align="justify">
+What I hope to achieve is a somewhat working prototype.
+</p><br />
+
+### Gladys Chua | @gladyschua
+<p align="justify">
+With a science background, my strengths include experimental design, reading research papers, data analysis, and having reasonable writing ability. However, I am aware that my writing can be improved as it tends to be verbose, and can have poor sentence structure. 
+</p>
+<p align="justify">
+In the context of Human-Computer Interaction and Interaction Design, I am still finding opportunities to develop my user research knowledge and am keen on gaining more experience in writing good non-leading questions and developing good protocols to obtain better insights. I hope to find a mentor in this respect. Having transitioned from hardcore marine environmental science, I want to work on meaningful design projects as a means to improving the human experience. Increasingly, we are putting our well-being into the hands of algorithms, but I am not sure they deserve that much trust. That being said, I am still trying to construct a more nuanced worldview, learning non-violent communication and looking for meaning and understanding in what is not said.
+</p>
+<p align="justify">
+Through this project, I hope to explore human-centred design and value-centred design, through co-designing a system and deciding on an appropriate interaction paradigm. Hopefully, we can come up with an initial prototype that can then be an evolving technology probe for the next few iterations.
+</p>
+
+***
 
 # SCORE Analysis
 The team should provide a SCORE analysis of the project and team. In conducting the analysis, you should be answering the question “What do we need to have this project succeed?” and should consider:
