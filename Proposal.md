@@ -75,10 +75,48 @@ Through this project, I hope to explore human-centred design and value-centred d
 
 # SCORE Analysis
 The team should provide a SCORE analysis of the project and team. In conducting the analysis, you should be answering the question “What do we need to have this project succeed?” and should consider:
-  * Strengths within the team - in skills, knowledge, experience, access, attitudes, work ethic. This should look beyond the technical and design skills of the team. You are not your ability to code well in a particular language.
-  * Strengths around the project concept - ie. access to resources, user  
-  * Challenges within the team - what might prevent the team working together effectively.
-  * Challenges around the project - concept, domain, access etc
-  * Options - what opportunities & risks exist in the project concept, project workload or approach, team dynamics. Every opportunity is a risk, and every risk is an opportunity.
-  * Responses - how others might respond to the project
-
+  ### Strengths within the team
+     - Access to postgraduate/ mature student life experiences
+     - Access to peers for user research and design knowledge
+     - Access to peers for database and web development programming background
+     - Access to peers for enthusiasm and passion for motivation and conducive learning
+     - Access to peers for ideas, perspectives, and opinions
+     - Access to peers for critique and feedback
+  ### Strengths around the project concept
+     - Access to resources available to the physical computing students
+     - Access to user groups through our network, and Ms Jacki Liddle
+     - Access to breadth and depth of literature from the University of Queensland library subscriptions
+     - Access to knowledge and maturity, as well as in depth understanding of user research, through our amazing tutors and instructors
+     - Access to our peers for feedback on the feasibility of our design concept
+     - Access to our peers for refining our system concept statement to bridge mental models
+     - Access to peers and tutors for the suite of programming language knowledge and know-how in terms of interoperability
+  ### Challenges within the team
+     - Challenges arising from different understandings of requirements for the assignment and assessment rubric terminology
+     - Challenges arising from varied schedules, commitments in life, workload throughout the semester
+     - Challenges arising from disconnecting from the Internet and not having access to agreed modes of communication
+     - Challenges arising from the ability to quickly devise a prototype
+     - Challenges arising from the lack of inspiration and imagination
+     - Challenges arising from participating in remote collaboration and idea generation
+     - Challenges arising from illness and (family-related) emergencies
+     - Challenges arising from insufficient timely feedback
+  ### Challenges around the project
+     - Challenges arising from having a broad domain that is difficult to narrow in scope
+     - Difficult to hone in on our primary user group from the broad category of PwD and their social sub-system
+     - Challenges arising from lacking access to user groups due to varied schedules and time-poor nature of stakeholders
+     - Challenges arising from lack of sufficient empathy for our primary user group
+  ### Options - "Every opportunity is a risk, and every risk is an opportunity."
+     - Risky to choose PwD as primary stakeholders because it is hard to get in touch and get information from them but, it would be an opportunity to make something useful and helpful for them
+     - Risky to touch base after two week sprints, but therein lies the opportunity for us to acknowledge our working styles, varied schedules, and work on our time management skills to address our tendencies for procrastinating
+     - Risky to let people develop their chosen skills, due to the short time frame, but therein lies the opportunity to make sure everyone is empowered and make sure everyone is on the same page
+     - Risky to choose to design around easing the problems of carers, as it could be a wicked problem, but therein lies the opportunity to document failures from technology probes, and practice user-centred design to attempt to create something to benefit society
+  ### Responses - how others might respond to the project
+     - Dementia patients might feel that we are excluding them from the design process
+     - Dementia carers might feel that there issues are not as important as those they are caring for
+     - Dementia carers might be time poor and thus unable to fully engage with the project
+     - What do dementia carer participants get out of it?
+     - Invite any participants to the showcase, involve them in the process, make them feel valued
+  ### Effectiveness - how effective is the project 
+     - Our plan of work is efficient
+     - Don’t skim over user needs stage 
+     - Constantly revisit user requirements in order to ensure that the final system effectively meets user needs
+     - An effective design solution won’t impede the duties and responsibilities of the carer (i.e. can’t distract)
