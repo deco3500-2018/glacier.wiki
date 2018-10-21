@@ -1,3 +1,5 @@
+**PHASE I**
+
 [Introduction](https://github.com/deco3500-2018/glacier/wiki/Proposal#introduction)
 
 [Domain Research](https://github.com/deco3500-2018/glacier/wiki/Proposal#domain)
@@ -18,5 +20,9 @@
 [About the Team](https://github.com/deco3500-2018/glacier/wiki/Proposal#team-glacier-)
 
 [SCORE Analysis](https://github.com/deco3500-2018/glacier/wiki/Proposal#score-analysis)
+
+**PHASE II**
+
+[Design Process Overview] (https://github.com/deco3500-2018/glacier/wiki/Design-Process-Overview)
 
 [References](https://github.com/deco3500-2018/glacier/wiki/Proposal#references)
