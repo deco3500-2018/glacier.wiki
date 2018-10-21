@@ -23,6 +23,6 @@
 
 **PHASE II**
 
-[Design Process Overview] (https://github.com/deco3500-2018/glacier/wiki/Design-Process-Overview)
+[Design Process Overview](https://github.com/deco3500-2018/glacier/wiki/Design-Process-Overview)
 
 [References](https://github.com/deco3500-2018/glacier/wiki/Proposal#references)
