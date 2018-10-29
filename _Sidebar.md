@@ -25,4 +25,12 @@
 
 [Design Process Overview](https://github.com/deco3500-2018/glacier/wiki/Design-Process-Overview)
 
+* [Conference Poster & Promotional Materials](https://github.com/deco3500-2018/glacier/wiki/Design-Process-Overview#conference-poster--promotional-material-)
+
+* [Prototype](https://github.com/deco3500-2018/glacier/wiki/Design-Process-Overview#prototype)
+
+* [Summary](https://github.com/deco3500-2018/glacier/wiki/Design-Process-Overview#summary)
+
+* [Team Glacier](https://github.com/deco3500-2018/glacier/wiki/Design-Process-Overview#team-glacier-)
+
 [References](https://github.com/deco3500-2018/glacier/wiki/Proposal#references)
