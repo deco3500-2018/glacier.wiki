@@ -1,7 +1,8 @@
 # Conference poster & Promotional Material
-<em>Something's brewing! Watch this space for future updates.</em>
 
 <p><img src="http://drive.google.com/uc?export=view&id=1JDTSaOZJWUqBZ03zyhZG6hlGvTPQRT8P" height=100% width=100% alt="Campfire Poster"><br /></p>
+
+<p><img src="http://drive.google.com/uc?export=view&id=19vKgVmqNKtGux6D0JhF_jT2BGHfYjtSs" height=100% width=100% alt="Campfire Booth"><br /></p>
 
 # Prototype
 <p align="justify">
