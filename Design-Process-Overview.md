@@ -65,10 +65,51 @@ Whilst dementia progression cannot be stemmed or reversed, the behavioural and p
 </p>
 
 # User testing
+
+<p align="justify"> Our user testing at the showcase revealed that many users understood the conceptual links between our device and application to people with dementia and their carers. The summary of conversations (semi-structured) are below and analysed in greater detail further on.</p>
+
+<img src="https://imgur.com/a/ow61DYu" alt="User testing of Campfire" width="10%" align="right">
+
 ## Results
-<p align="justify">
-<em> Our user testing at the showcase revealed that many users understood the conceptual links between our device and application to people with dementia and their carers....Go through results....photos from showcase.</em>
-</p>
+P01 (student participant):
+*Music player box is reminiscent of an old time music box player, the sort with a ballerina inside.
+*Liked the colour coordination.
+ 
+P02 (informed expert):*
+*Prompts are essential as you get older, things like names and photos can really help.
+*Curating photos can be a useful activity.
+*Artefacts are better for discussion, reading and naming things can help them last longer in the minds of the person with dementia so labels are very important.
+*Questioned whether you needed to know whose song it is in order to truly engage with the activity, as she thought that the most important part was why the person chose the song.
+*Factoring in questions to ask conversations and places and spaces in photographs too.
+*Overall, said that she really liked the concept and build of the simple music player and told us to look into the example from Bristol for accessibility as their buttons were much bigger.
+*Suggested that we discuss with a researcher at The University of Queensland if we wanted to test at Aveo (a retirement village).
+ 
+P03 (industry professional):*
+*Really liked the concept overall and thought it was a simple, novel approach.
+*Thought that it was hard to gauge the success of the product without true user testing with the demographic.
+ 
+P04 (industry professional):*
+*Thought that the integration with the application and main player was done well and liked the theme and branding ("It ties it all together).
+*Thought that user testing would help us moving forward as we might pivot direction with our audience.
+*Suggested we more thoroughly test our design guidelines and accessibility for our product before testing.
+
+##Analysis
+<p align="justify"> Analysis of the testing session overall indicated that most users understood and could appreciate the purpose and concept as created to test with multi-person/generational households and to later potentially apply learnings to a product developed for people with dementia. Many users did however give general feedback that they thought testing with people with dementia would be an essential next step. Most participants enjoyed the novel and tangible elements of the product, reflecting our own observations during testing of the final prototype with a multi-person/generatinal household, although one expert user did indicate that the button size and functionality would be problematic for our intended true end user or the elderly. Aspects of the digital interface were similarly appreciated, with most participants focusing on the colour coordination and approving of this, however our expert user did also ask whether we needed to list who the song had been chosen by on the screen.</p>
+
+<p align="justify"> In terms of observations, we noted that the nature of the showcase made it difficult at times to properly test the multi-person aspect of the device, with our team often having to fill in as a 'second' account user in order to better demonstrate the functionality of the device. However, other than this minor hiccup it was found that most users were able to quicky understand how to load up the page on their mobile phone application and the overwhelming majority of users found that it was incredibly easy to use the physical product itself which is very promising for our team moving forward if we hope to apply these learnings.</p>
+
+##Iteration/Changes
+<p align="justify"> From the feedback provided at Showcase and with our final prototype testing with a large family, accounting also for our observations, we would change the following aspects of the product moving forward:
+* Investigate whether buttons could be redeveloped so as to allow for easier tangible interactions for the elderly and people with dementia
+* Test the removal of user listed on the screen when their song comes up
+* Do a heuristic evaluation of our phone application to test for accessibility or usabilty issues more thoroughly.
+
+This would be in tandem with our other steps moving forward, which include:
+* Working more closely with a multi-person/generational household to test the aforementioned steps and develop better functionality and a more closely working product
+* Act as 'expert users' using empathy exercises and harnessing the knowledge and consultations with experts in order to have our early prototype 'approved'
+* Then finding a way to test with people with dementia and/or the elderly in order to conduct a condensed 'participatory design' style of redesign so as to incorporate as much lived experience or feedback from this demographic
+
+We believe that in following the above steps (or a suitable variation of it) will help us best deliver a meaningful produt that truly helps people with dementia connect with their loved ones and extended family and friends networks to create positive emotional connections.
 
 # Team Glacier <img src="http://drive.google.com/uc?export=view&id=12sjlZ6w9ZnHw1xcyiO0GUscfp7qK94o8" height="90" alt="Team Glacier Logo" align="right">
 <p align="justify">
