@@ -63,6 +63,12 @@ Whilst dementia progression cannot be stemmed or reversed, the behavioural and p
 <em>Something's brewing! Watch this space for future updates.</em>
 </p>
 
+# User testing
+## Results
+<p align="justify">
+<em> Our user testing at the showcase revealed that many users understood the conceptual links between our device and application to people with dementia and their carers....Go through results....photos from showcase.</em>
+</p>
+
 # Team Glacier <img src="http://drive.google.com/uc?export=view&id=12sjlZ6w9ZnHw1xcyiO0GUscfp7qK94o8" height="90" alt="Team Glacier Logo" align="right">
 <p align="justify">
 <em>Something's brewing! Watch this space for future updates.</em>
