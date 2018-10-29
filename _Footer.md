@@ -1,4 +1,5 @@
 # References
+## Literature
 
 Alzheimers-Australia-Numbered-Publication-42.pdf. (n.d.). Retrieved from https://www.dementia.org.au/files/NATIONAL/documents/Alzheimers-Australia-Numbered-Publication-42.pdf
 
@@ -71,3 +72,8 @@ Vasara, P. (2015). Not ageing in place: Negotiating meanings of residency in age
 Vogt, J., Luyten, K., Van den Bergh, J., Coninx, K., & Meier, A. (2012). Putting Dementia into Context. In M. Winckler, P. Forbrig, & R. Bernhaupt (Eds.), Human-Centered Software Engineering (Vol. 7623, pp. 181–198). Berlin, Heidelberg: Springer Berlin Heidelberg. https://doi.org/10.1007/978-3-642-34347-6_11
 
 Westphal, B. J., Lee, H., Cheung, N.-M., Teo, C. G., & Leong, W. K. (2017). Experience of designing and deploying a tablet game for people with dementia. In Proceedings of the 29th Australian Conference on Computer-Human Interaction (pp. 31–40). Brisbane, Queensland, Australia: ACM Press. https://doi.org/10.1145/3152771.3152775
+
+## Design resources
+Icons on the actual poster go here....
+
+## Music
