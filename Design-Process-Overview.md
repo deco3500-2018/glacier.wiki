@@ -28,17 +28,24 @@ For the purposes of testing, the prototype was placed onto a UQ Zone for public 
 With a UQ account: 
 
 1. A UQ zone/server was created with php enabled. [UQ Zone instructions](https://help.eait.uq.edu.au/smartos/webproject/getting-started.html)
-1. The source files were transferred onto the zone. 
-1. Enabled public access. [UQ PA Instructions](https://help.eait.uq.edu.au/smartos/webproject/sso.html)
+2. The source files were transferred onto the zone. 
+3. Enabled public access. [UQ PA Instructions](https://help.eait.uq.edu.au/smartos/webproject/sso.html)
 > index.html was moved to the very front of the server (https://glacier.uqcloud.net/index.html) to smooth over the landing process. This is not the default set-up
 4. Using phpMyAdmin, or similar, create a database called _campfire_ and a table called _songs_
-1. load _songs_ with data from _songs.csv_ 
+5. Load _songs_ with data from _songs.csv_ 
 
-For a standard deployment method, go [here.](https://github.com/deco3500-2018/glacier/wiki/YouTube-Web-App-Quick-Deployment) 
+For a standard deployment method, visit the [YouTube Web App Quick Deployment Page](https://github.com/deco3500-2018/glacier/wiki/YouTube-Web-App-Quick-Deployment).
 
-[Live Player.php web interface](https://glacier.uqcloud.net/campfire-mp3/public/player.php).
+### Campfire alpha version 
+[Link to Player.php web interface](https://glacier.uqcloud.net/campfire-mp3/public/player.php) 
 
-[Live User One Interface](https://glacier.uqcloud.net/campfire-mp3/public/user1.php).
+| [Live User One Interface](https://glacier.uqcloud.net/campfire-mp3/public/user1.php)  | [Live User Two Interface](https://glacier.uqcloud.net/campfire-mp3/public/user2.php) | [Live User Three Interface](https://glacier.uqcloud.net/campfire-mp3/public/user3.php) | [Live User Four Interface](https://glacier.uqcloud.net/campfire-mp3/public/user4.php)
+| ------------- | ------------- | ------------- | ------------- |
+| <img src="http://drive.google.com/uc?export=view&id=1s7TQYuH1uYJnbtANaY7CmWWZKz4_uEZV" alt="Campfire User 1" width="100%" align="center">  | <img src="http://drive.google.com/uc?export=view&id=12n70Q88ATKMqMkA6knOYwv7i2MMYbL2O" alt="Campfire User 2" width="100%" align="center">  | <img src="http://drive.google.com/uc?export=view&id=1ZDbIudILkydpTpIpHMoigzWyzC2PQDDc" alt="Campfire User 3" width="100%" align="center">  | <img src="http://drive.google.com/uc?export=view&id=1kc1tZiohRHu0e9RADdPuUL3l88ikkKTC" alt="Campfire User 4" width="100%" align="center">  |
+
+
+</p>
+
 
 # Summary
 
