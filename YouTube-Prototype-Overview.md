@@ -3,9 +3,14 @@ This prototype uses YouTube for it's music library. It stores song data, such as
  
 **Branch Location:** currently located on the master branch. 
 
+[Database](##Database) 
+[Player.php](##Player.php) 
+[User#.php](##User#.php) 
+[Design Changes](#Design Changes)
+
 # Functional Overview (Current)
 
-## Database
+##Database
 The database manages song data. _player.php_ and _user#.php_ connect to this database in order to pull and send data to it. Users can only change the selected value of songs through their corresponding user interface. 
 
 ### Structure
@@ -17,7 +22,7 @@ The database manages song data. _player.php_ and _user#.php_ connect to this dat
 * **user** – which user the song belongs to (one, two, three, four) 
 * **color** – user color 
 
-## Player.php
+##Player.php
 On loading the page, the player.php immediately queries the database for any "selected" songs.  It indicates if users are present, or if there are no songs. If there is at least one song present, the player will change to the first song after 3 seconds. 
 
 _No Users_
@@ -94,3 +99,16 @@ The only way for a user to make selected=0 is to press "Not anymore". This sets 
     UPDATE `songs` 
     SET selected = 0 
     WHERE user = 'one'
+
+# Design Changes 
+
+This section details the reasoning behind design changes to the prototype back-end. 
+
+### YouTube to mp3 files
+
+The most significant change for this prototype was moving away from YouTube clips to mp3 files. Not only did this remove a visual element from the design, it also changed and increased back-end processing. There were two main reasons for this: 
+
+1. Music videos from YouTube cannot be properly embedded on a server and then accessed remotely. This may be due to copyright protection or some other form of encryption specific to music videos. In practical terms, this means that the server machine can display embedded music videos, but other devices cannot do the same. 
+1. User feedback and Team discussion suggested that the music videos should either be the focus of each "screen" or should not be displayed at all. The team decided Campfire should focus on the music and less on the visual aspect of a song. 
+
+For these reasons, _player.php_ was changed from using embedded YouTube clips to mp3 files. 
