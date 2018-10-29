@@ -3,14 +3,14 @@ This prototype uses YouTube for it's music library. It stores song data, such as
  
 **Branch Location:** currently located on the master branch. 
 
-[Database](##Database) 
-[Player.php](##Player.php) 
-[User#.php](##User#.php) 
-[Design Changes](#Design Changes)
+Go to: [Database](#database) 
+ | [Player.php](#playerphp) 
+ | [User#.php](#userphp) 
+ | [Design Changes](#design-Changes)
 
 # Functional Overview (Current)
 
-##Database
+## Database
 The database manages song data. _player.php_ and _user#.php_ connect to this database in order to pull and send data to it. Users can only change the selected value of songs through their corresponding user interface. 
 
 ### Structure
@@ -22,7 +22,7 @@ The database manages song data. _player.php_ and _user#.php_ connect to this dat
 * **user** – which user the song belongs to (one, two, three, four) 
 * **color** – user color 
 
-##Player.php
+## Player.php
 On loading the page, the player.php immediately queries the database for any "selected" songs.  It indicates if users are present, or if there are no songs. If there is at least one song present, the player will change to the first song after 3 seconds. 
 
 _No Users_
