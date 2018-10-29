@@ -17,7 +17,7 @@ Two software prototypes were developed during this process. One focused on using
 
 [Spotify Prototype Overview]().
 
-[YouTube-MP3 Prototype Overview]().  
+[YouTube-MP3 Prototype Overview](https://github.com/deco3500-2018/glacier/wiki/YouTube-Prototype-Overview).  
 
 ### UQ Deployment 
 <p align ="justify">
