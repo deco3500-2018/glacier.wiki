@@ -1,8 +1,10 @@
-# Conference poster & Promotional Material
+# Conference poster & Promotional Material <img src="http://drive.google.com/uc?export=view&id=1HX3RUVslBZLyEeEWlFzFTKgzIFBy4z6u" alt="Campfire Logo" width="5%" align="right">
+<p align="center">
+<img src="http://drive.google.com/uc?export=view&id=19vKgVmqNKtGux6D0JhF_jT2BGHfYjtSs" alt="Campfire Booth" width="80%" align="center"></p>
+<p align="center">
+<img src="http://drive.google.com/uc?export=view&id=1JDTSaOZJWUqBZ03zyhZG6hlGvTPQRT8P" alt="Campfire Poster" width="80%" align="center">
+</p>
 
-<p><img src="http://drive.google.com/uc?export=view&id=1JDTSaOZJWUqBZ03zyhZG6hlGvTPQRT8P" height=100% width=100% alt="Campfire Poster"><br /></p>
-
-<p><img src="http://drive.google.com/uc?export=view&id=19vKgVmqNKtGux6D0JhF_jT2BGHfYjtSs" height=100% width=100% alt="Campfire Booth"><br /></p>
 
 # Prototype
 ## Hardware
