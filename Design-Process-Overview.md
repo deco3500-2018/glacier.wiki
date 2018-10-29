@@ -68,7 +68,7 @@ Whilst dementia progression cannot be stemmed or reversed, the behavioural and p
 
 <p align="justify"> Our user testing at the showcase revealed that many users understood the conceptual links between our device and application to people with dementia and their carers. The summary of conversations (semi-structured) are below and analysed in greater detail further on.</p>
 
-<img src="https://imgur.com/a/ow61DYu" alt="User testing of Campfire" width="10%" align="right">
+<img src="https://i.imgur.com/HnV4zTC.jpg" alt="User testing of Campfire" align="right">
 
 ## Results
 P01 (student participant):
@@ -93,12 +93,12 @@ P04 (industry professional):*
 *Thought that user testing would help us moving forward as we might pivot direction with our audience.
 *Suggested we more thoroughly test our design guidelines and accessibility for our product before testing.
 
-##Analysis
+## Analysis
 <p align="justify"> Analysis of the testing session overall indicated that most users understood and could appreciate the purpose and concept as created to test with multi-person/generational households and to later potentially apply learnings to a product developed for people with dementia. Many users did however give general feedback that they thought testing with people with dementia would be an essential next step. Most participants enjoyed the novel and tangible elements of the product, reflecting our own observations during testing of the final prototype with a multi-person/generatinal household, although one expert user did indicate that the button size and functionality would be problematic for our intended true end user or the elderly. Aspects of the digital interface were similarly appreciated, with most participants focusing on the colour coordination and approving of this, however our expert user did also ask whether we needed to list who the song had been chosen by on the screen.</p>
 
 <p align="justify"> In terms of observations, we noted that the nature of the showcase made it difficult at times to properly test the multi-person aspect of the device, with our team often having to fill in as a 'second' account user in order to better demonstrate the functionality of the device. However, other than this minor hiccup it was found that most users were able to quicky understand how to load up the page on their mobile phone application and the overwhelming majority of users found that it was incredibly easy to use the physical product itself which is very promising for our team moving forward if we hope to apply these learnings.</p>
 
-##Iteration/Changes
+## Iteration/Changes
 <p align="justify"> From the feedback provided at Showcase and with our final prototype testing with a large family, accounting also for our observations, we would change the following aspects of the product moving forward:
 * Investigate whether buttons could be redeveloped so as to allow for easier tangible interactions for the elderly and people with dementia
 * Test the removal of user listed on the screen when their song comes up
@@ -109,7 +109,7 @@ This would be in tandem with our other steps moving forward, which include:
 * Act as 'expert users' using empathy exercises and harnessing the knowledge and consultations with experts in order to have our early prototype 'approved'
 * Then finding a way to test with people with dementia and/or the elderly in order to conduct a condensed 'participatory design' style of redesign so as to incorporate as much lived experience or feedback from this demographic
 
-We believe that in following the above steps (or a suitable variation of it) will help us best deliver a meaningful produt that truly helps people with dementia connect with their loved ones and extended family and friends networks to create positive emotional connections.
+We believe that in following the above steps (or a suitable variation of it) will help us best deliver a meaningful product that truly helps people with dementia connect with their loved ones and extended family and friends networks to create positive emotional connections. </p>
 
 # Team Glacier <img src="http://drive.google.com/uc?export=view&id=12sjlZ6w9ZnHw1xcyiO0GUscfp7qK94o8" height="90" alt="Team Glacier Logo" align="right">
 <p align="justify">
