@@ -5,8 +5,6 @@
 <img src="http://drive.google.com/uc?export=view&id=1JDTSaOZJWUqBZ03zyhZG6hlGvTPQRT8P" alt="Campfire Poster" width="80%" align="center">
 </p>
 
-[Link to Portfolio](https://github.com/deco3500-2018/glacier/blob/master/Campfire%20Portfolio.pdf)
-
 # Prototype
 ## Hardware
 <p align="justify">
@@ -60,8 +58,8 @@ Whilst dementia progression cannot be stemmed or reversed, the behavioural and p
 </p>
 
 # Process
-<p align="justify">
-<em>Something's brewing! Watch this space for future updates.</em>
+<p align="justify"> Our process is outlined in greater detail within our design portfolio
+[Link to Portfolio](https://github.com/deco3500-2018/glacier/blob/master/Campfire%20Portfolio.pdf)
 </p>
 
 # User testing
