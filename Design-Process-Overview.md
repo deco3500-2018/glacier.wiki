@@ -5,6 +5,7 @@
 <img src="http://drive.google.com/uc?export=view&id=1JDTSaOZJWUqBZ03zyhZG6hlGvTPQRT8P" alt="Campfire Poster" width="80%" align="center">
 </p>
 
+[Link to Portfolio](https://github.com/deco3500-2018/glacier/blob/master/Campfire%20Portfolio.pdf)
 
 # Prototype
 ## Hardware
