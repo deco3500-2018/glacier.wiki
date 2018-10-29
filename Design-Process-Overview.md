@@ -5,9 +5,38 @@
 <p><img src="http://drive.google.com/uc?export=view&id=19vKgVmqNKtGux6D0JhF_jT2BGHfYjtSs" height=100% width=100% alt="Campfire Booth"><br /></p>
 
 # Prototype
+## Hardware
 <p align="justify">
 <em>Something's brewing! Watch this space for future updates.</em>
 </p>
+
+## Software
+<p align="justify">
+Two software prototypes were developed during this process. One focused on using Spotify APIs and local server controls, while the other focused on using YouTube clips and basic PHP. The YouTube version became the main prototype because it was easier to iterate on and deploy to a public sphere, and the Spotify prototype required more rigorous and time-consuming authentication. 
+</p>
+
+[Spotify Prototype Overview]().
+
+[YouTube-MP3 Prototype Overview]().  
+
+### UQ Deployment 
+<p align ="justify">
+For the purposes of testing, the prototype was placed onto a UQ Zone for public testing. These instructions cover the steps required for the process. 
+
+With a UQ account: 
+
+1. A UQ zone/server was created with php enabled. [UQ Zone instructions](https://help.eait.uq.edu.au/smartos/webproject/getting-started.html)
+1. The source files were transferred onto the zone. 
+1. Enabled public access. [UQ PA Instructions](https://help.eait.uq.edu.au/smartos/webproject/sso.html)
+> index.html was moved to the very front of the server (https://glacier.uqcloud.net/index.html) to smooth over the landing process. This is not the default set-up
+4. Using phpMyAdmin, or similar, create a database called _campfire_ and a table called _songs_
+1. load _songs_ with data from _songs.csv_ 
+
+For a standard deployment method, go [here.](https://github.com/deco3500-2018/glacier/wiki/YouTube-Web-App-Quick-Deployment) 
+
+[Live Player.php web interface](https://glacier.uqcloud.net/campfire-mp3/public/player.php).
+
+[Live User One Interface](https://glacier.uqcloud.net/campfire-mp3/public/user1.php).
 
 # Summary
 
