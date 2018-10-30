@@ -16,7 +16,7 @@
 Two software prototypes were developed during this process. One focused on using Spotify APIs and local server controls, while the other focused on using YouTube clips and basic PHP. The YouTube version became the main prototype because it was easier to iterate on and deploy to a public sphere, and the Spotify prototype required more rigorous and time-consuming authentication. 
 </p>
 
-[Spotify Prototype Overview]().
+[Spotify Prototype Overview](https://github.com/deco3500-2018/glacier/wiki/Spotify-Prototype-Overview).
 
 [YouTube-MP3 Prototype Overview](https://github.com/deco3500-2018/glacier/wiki/YouTube-Prototype-Overview).  
 
