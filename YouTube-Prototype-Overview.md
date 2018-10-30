@@ -56,7 +56,7 @@ Each song is given their own screen. The main colour indicates which user the so
 * **Refresh** - Standard refresh methods, Campfire symbol in the top right 
 
 ### Plugins 
-The fullPage.js plugin is used in this file. It uses css and js to style the page so that individual divs of the specific class (section?) each take up a full screen. In player.php, the plugin is used to assign each song its own 'screen' as well as managing standard HTML auto-play functionality with its own js codebase.
+The fullPage.js plugin is used in this file. It uses css and js to style the page so that individual divs of the specific class, section, each take up a full screen. In player.php, the plugin is used to assign each song its own 'screen' as well as managing standard HTML auto-play functionality with its own js codebase.
 
 fullPage.js uses the Spacebar and Down-arrow to scroll down, and the Up-arrow to scroll up. 
 
