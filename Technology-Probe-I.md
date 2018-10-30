@@ -201,6 +201,7 @@ The study suggests that in addition to the above findings, the interface has to 
 * Perhaps, using the Gerdner protocol can help facilitate the shared playlist queuing of songs, beyond taking into account the individual's preferences and taste, but also to moderate song choice to promote an overall positive affect (i.e. filter out depressive songs in minor keys, or songs that are aggressive or triggering- e.g. techno, rap, heavy metal)
 * The use of prompts to facilitate user-awareness when a song is played can help initiate reflective activities and support conversations around song choice or memories tied to the song
 * Song searching can be facilitated using non-traditional interaction paradigms such as sound detection or vocalised instruction (e.g. SHAZAM technologies for song recognition through frequency and classification algorithms, as well as speech-to-text technologies and web-crawling advancements)
+* Tangible user interfaces should be explored
 
 <img src="http://drive.google.com/uc?export=view&id=108Nr2rUq4uU_ztMD7lx6qI9P1UJcdbf4" alt="Technology probe summary of results" width="100%" align="center">
 
