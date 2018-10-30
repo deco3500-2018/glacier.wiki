@@ -120,9 +120,8 @@ We believe that in following the above steps (or a suitable variation of it) wil
 
 # Team Glacier <img src="http://drive.google.com/uc?export=view&id=12sjlZ6w9ZnHw1xcyiO0GUscfp7qK94o8" height="90" alt="Team Glacier Logo" align="right">
 <p align="justify">
-<em>Team allocation of tasks</em>
+<em>Team allocation of tasks</em></p>
 * Nate - digital prototype coding/build, research, user testing
 * India - carboard build, research, user testing
 * Gladys - physical wood build, research, writing & proofing
 * Tiril - Spotify research
-</p>
