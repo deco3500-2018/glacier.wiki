@@ -148,9 +148,13 @@ Each household participating was supplied with a speaker with which they can use
 <p align="justify">
 Participants found the use of a shared playlist and the use of a communal speaker a worthwhile experience that is designed to support engagement and bonding. Whilst music tastes may differ from individual to individual, the overall consensus between participants were that music had triggered an overall positive affect, though sometimes the negotiation process felt unnatural. </p>
 
+<p align="justify">
 The presence of dominant personalities was also observed during the study, which led to the need to design for turn-taking, to facilitate the impression of a shared experience when using such technologies (groupware). Additionally, the use of a 'smart' or responsive playlist which detects user presence in the vicinity may help promote more natural engagement. The queuing and 'un-queuing' of songs in the shared playlist may provide greater flexibility to song choice in a shared situation.
+</p>
 
+<p align="justify">
 Participants tend to pick classic or older songs when using a shared playlist, citing reasons that they "can generate a special feeling no matter how many times you [have] listen[ed] to it". The use of music to facilitate reflective exercises such as reminiscence activities has been cited extensively in literature, and this study does not prove otherwise. In fact, when interviewed about their thoughts regarding a particular song that has importance for the household, the following response followed:
+
 <blockquote>
 <p>"P01: we had a tape- like a labour… </p></br>
 <p>P03: Relaxation… </p></br>
@@ -165,7 +169,8 @@ However, the sentiment was not shared by all household members, as it triggered 
 
 * Curation process should allow users to proceed in the activity as individuals due to the nature of the activity
 * Songs that are on the shared playlist can be randomised by the system to allow for turn-taking
-* 
+* Perhaps, using the Gerdner protocol can help facilitate the shared playlist queuing of songs, beyond taking into account the individual's preferences and taste, but also to moderate song choice to promote an overall positive affect (i.e. filter out depressive songs in minor keys, or songs that are aggressive or triggering)
+* The use of prompts to facilitate user-awareness when a song is played can help initiate conversations about song choice or memories tied to the song
 
 <img src="http://drive.google.com/uc?export=view&id=108Nr2rUq4uU_ztMD7lx6qI9P1UJcdbf4" alt="Technology probe summary of results" width="100%" align="center">
 
