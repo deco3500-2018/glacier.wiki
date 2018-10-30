@@ -6,7 +6,11 @@ members, with ages spanning from early 20s to over 50. Testing indicated a stron
 preference for physical, tangible buttons and interface mechanisms, even though touch
 was the most common paradigm for a music player. Users stated that they found elements
 of the interface clunky, but all of them enjoyed the ability to hear and comment on
-each others’ songs, sparking conversation. The outcomes of our testing and evaluation
+each others’ songs, sparking conversation. </p>
+
+<p> The outcomes of our testing and evaluation
 indicated that the buttons must be made larger for use and that functionality should be
-expanded to match expectations of a music player. Overall, users saw the product as a
+expanded to match expectations of a music player. For instance, consider the below statement from one participant:</p>
+> Bigger is important when working with multiple generations, you need something more visually obvious. If our parents were using it they wouldn’t be able to properly. The screen is better but we need bigger buttons
+<p> Overall, users saw the product as a
 largely social one and enjoyed the partner mobile application, with a preference for the box.</p>
