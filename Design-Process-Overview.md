@@ -36,11 +36,28 @@ With a UQ account:
 For a standard deployment method, visit the [YouTube Web App Quick Deployment Page](https://github.com/deco3500-2018/glacier/wiki/YouTube-Web-App-Quick-Deployment).
 
 ### Campfire alpha version 
+#### Player
 [Link to Player.php web interface](https://glacier.uqcloud.net/campfire-mp3/public/player.php) 
+
+1. Use the link to set up the player device. Make sure the device/browser is able to handle both JS and html5 audio tags. 
+1. If you are using the Campfire Box, connect the device to the MakeyMakey and insert into the slot. 
+1. If there are songs in the playlist, the first song will play 3 seconds after loading. 
+1. Press the campfire in the top-right corner to refresh and check for selected songs
+* To change song, or move on to the next song, press skip on the Campfire Box, scroll down, or use the down arrow-key. 
+* To go back to a song, press back on the Campfire Box, scroll up, or use the up or left arrow-key. 
+* To play and pause music press play/pause on the Campfire Box, press the right arrow-key, or use the on screen controls. 
+
+#### User
 
 | [Live User One Interface](https://glacier.uqcloud.net/campfire-mp3/public/user1.php)  | [Live User Two Interface](https://glacier.uqcloud.net/campfire-mp3/public/user2.php) | [Live User Three Interface](https://glacier.uqcloud.net/campfire-mp3/public/user3.php) | [Live User Four Interface](https://glacier.uqcloud.net/campfire-mp3/public/user4.php)
 | ------------- | ------------- | ------------- | ------------- |
 | <img src="http://drive.google.com/uc?export=view&id=1s7TQYuH1uYJnbtANaY7CmWWZKz4_uEZV" alt="Campfire User 1" width="100%" align="center">  | <img src="http://drive.google.com/uc?export=view&id=12n70Q88ATKMqMkA6knOYwv7i2MMYbL2O" alt="Campfire User 2" width="100%" align="center">  | <img src="http://drive.google.com/uc?export=view&id=1ZDbIudILkydpTpIpHMoigzWyzC2PQDDc" alt="Campfire User 3" width="100%" align="center">  | <img src="http://drive.google.com/uc?export=view&id=1kc1tZiohRHu0e9RADdPuUL3l88ikkKTC" alt="Campfire User 4" width="100%" align="center">  |
+
+1. Use one of the links to load the user interface. 
+1. Follow the prompts to choose your music.
+1. Select the songs you want to add to the playlist. Press submit to add the music to the playlist. 
+1. Turn attention to the player device. Press ‘not listening anymore’ when you leave or stop listening. 
+
 
 </p>
 
