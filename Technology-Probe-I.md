@@ -11,6 +11,30 @@ We sought to define the focus of the study around understanding how people negot
 Participants were recruited from within the team’s broad networks and prepare instructions for them to understand the nature and requirements of the study.
 </p>
 
+### Preliminary Semi-structured Interview 
+
+Q1. Do you give consent to allow the researchers to use your data for their design research purposes?
+
+Q2. Could you tell us a little bit about who lives in the household?
+
+Q3. Do have any specific routines or jobs that impact how often your in the household?
+
+Q4. Do you listen to music much in the household?
+
+Q5. Would you normally listen together or alone?
+
+Q6. When would you play music out loud?
+
+Q7. Could you tell us about a time when you listened to music together?
+
+Q8. Who chooses when and what music is played?
+
+Q9. Was it always this way? Have things changed at all?
+
+Q10. Can you tell us about a particular song that has importance for the household?
+
+Q11. Is there anything else you’d like to add before we move on?
+
 ### Pre-study brief
 <p align="justify">
 We have scheduled a face-to-face meeting with each participant (or someone who was elected to represent the household), prior to the study to discuss the tools they will be using, answer any questions they may have, and get them ready to log.
