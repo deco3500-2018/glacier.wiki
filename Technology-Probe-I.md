@@ -17,7 +17,7 @@ We have scheduled a face-to-face meeting with each participant (or someone who w
 </p>
 
 ***
-
+> >
 ## Participant Information Sheet
 #### Project
 <p align="justify">
@@ -41,7 +41,9 @@ We would like to know more about your interactions with others while curating a 
 <li> What factors contribute to making people feel connected or like they are part of an experience that is ongoing in a household?</li>
 <li> What emotions were evoked during the playing of a song?</li>
 <li> Whether technology plays a role within this</li>
+</ul>
 
+<p align="justify">
 Our first correspondence will include interviews questions regarding your demographics and subsequent correspondence will include questions relevant to the (i) diary responses we are seeking on the post-it notes. You are encouraged to keep notes of anything you wish to include across the day, including photos of you, your surroundings, or something you find interesting. Your participation will involve answering these questions along with any other observations, thoughts or responses and return them back to us when we come by to collect the system.
 
 You will also be given responsibility of Bill, your speaker system that you will use to play this music throughout the study! Please return Bill in a safe condition and text us if you have any technical issues with Bill throughout the study.
@@ -56,7 +58,7 @@ Throughout this diary study, we will be asking you to observe and record things 
 <p align="justify">
 If you require any additional information about our research, we will be able to discuss any questions you may have. The entire team greatly appreciate your help and cooperation in this research. 
 </p>
-
+> >
 ***
 
 ### Logging period 
