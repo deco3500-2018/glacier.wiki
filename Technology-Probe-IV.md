@@ -1,5 +1,7 @@
-<p> Technology probe IV, or the final prototype as tested with a multi-generational/multi-person family, was created in order to provide us with a greater understanding as to the usability and social elements of our final concept and to finetune any issues. Our raw data from the semi-structured interviews that occured after testing, as well as our observations of use and pre-testing interview [can be found here.](<https://docs.google.com/document/d/1bmeF2dvTNEj7jvlQoBvurLLLmhGT57HgG4Dubk7zmXU/edit?usp=sharing>)
+<p> Technology probe IV, or the final prototype as tested with a multi-generational/multi-person family, was created in order to provide us with a greater understanding as to the usability and social elements of our final concept and to finetune any issues. Our raw data from the semi-structured interviews that occured after testing, as well as our observations of use and pre-testing interview [can be found here.](https://docs.google.com/document/d/1bmeF2dvTNEj7jvlQoBvurLLLmhGT57HgG4Dubk7zmXU/edit?usp=sharing)
 </p>
+
+![Photograph of the Makey Makey-based prototype tested with a multi-generational family.](https://i.imgur.com/undefined.jpg)
 
 <p> Ultimately, this testing session focused on a household comprised of four
 members, with ages spanning from early 20s to over 50. Testing indicated a strong
