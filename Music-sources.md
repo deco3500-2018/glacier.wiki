@@ -46,6 +46,8 @@ Shake It Off by Taylor Swift retrieved from YouTube (https://www.youtube.com/wat
 
 Shape of You by Ed Sheeran retrieved from YouTube (https://www.youtube.com/watch?v=JGwWNGJdvx8). Last accessed 22/10/2018
 
+Something Just Like This by The Chainsmokers and Coldplay retrieved from YouTube (https://www.youtube.com/watch?v=FM7MFYoylVs). Last accessed 22/10/2018
+
 Texas Time by Keith Urban retrieved from YouTube (https://www.youtube.com/watch?v=XwFUY8RIKdM). Last accessed 22/10/2018
 
 These Words by Natasha Bedingfield retrieved from YouTube (https://www.youtube.com/watch?v=e5RuGj0g1tk). Last accessed 22/10/2018
