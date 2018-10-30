@@ -10,6 +10,10 @@ Go to: [Database](#database)
 
 # Functional Overview (Current)
 
+The main goal of this prototype is to investigate how user's share music with each other. It is not a technology prototype for testing search functions or proximity technology. 
+
+Therefore, this prototype provides users with a predetermined list of songs, selected from top hits of the last four decades, as well songs taken from prior Technology Probes. [Music List](https://github.com/deco3500-2018/glacier/wiki/Music-sources). Additionally, users are provided a "not listening" button instead of a proximity sensor. 
+
 ## Database
 The database manages song data. _player.php_ and _user#.php_ connect to this database in order to pull and send data to it. Users can only change the selected value of songs through their corresponding user interface. 
 
