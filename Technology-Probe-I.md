@@ -144,8 +144,9 @@ Each household participating was supplied with a speaker with which they can use
 </p>
 
 ### Results
+
 <p align="justify">
-Participants found the use of a shared playlist and the use of a communal speaker a worthwhile experience that is designed to support engagement and bonding. Whilst music tastes may differ from individual to individual, the overall consensus between participants were that music had triggered an overall positive affect, though sometimes the negotiation process felt unnatural.
+Participants found the use of a shared playlist and the use of a communal speaker a worthwhile experience that is designed to support engagement and bonding. Whilst music tastes may differ from individual to individual, the overall consensus between participants were that music had triggered an overall positive affect, though sometimes the negotiation process felt unnatural. </p>
 
 The presence of dominant personalities was also observed during the study, which led to the need to design for turn-taking, to facilitate the impression of a shared experience when using such technologies (groupware). Additionally, the use of a 'smart' or responsive playlist which detects user presence in the vicinity may help promote more natural engagement. The queuing and 'un-queuing' of songs in the shared playlist may provide greater flexibility to song choice in a shared situation.
 
@@ -157,6 +158,7 @@ Participants tend to pick classic or older songs when using a shared playlist, c
 </blockquote>
 
 However, the sentiment was not shared by all household members, as it triggered memories in some parties but not others. This is indicative of the possibility of music curation as an intimate, individual experience. However, when curated music is played aloud, it can promote conversation.
+
 </p>
 
 <img src="http://drive.google.com/uc?export=view&id=108Nr2rUq4uU_ztMD7lx6qI9P1UJcdbf4" alt="Technology probe summary of results" width="100%" align="center">
