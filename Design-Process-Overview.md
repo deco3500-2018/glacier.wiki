@@ -47,15 +47,17 @@ For a standard deployment method, visit the [YouTube Web App Quick Deployment Pa
 
 
 # Summary
-
 <em>What is the problem space?</em>
 <p align="justify">
 Dementia is an overarching term for diseases that lead to the decline of mental faculties and that which negatively affects the individual's memory, behaviour, and cognitive abilities. With the shared understanding of perceiving the model of context as an emergent feature of the "everyday, cultural, common-sense understandings of the nature of the social world" (Dourish, 2004), we are focusing our domain research on understanding the **implications of dementia**, as well as the everyday activities of the social sub-system as "it brings to our attention a set of problems about the ways in which context is conceived of in current design practice" and allows us to appreciate "practice as a dynamic process" (Dourish,
 2004).
 </p>
+
 <p align="justify">
 Whilst dementia progression cannot be stemmed or reversed, the behavioural and psychological symptoms can be alleviated, with greater emphasis placed on dementia care. In Australia, about 1.74% of the population are currently living with dementia, and the disease is said to be the "second leading cause of death" (Dementia Australia, 2018). More than ninety percent of People with Dementia (PwD) receive some form of assistance (The National Centre for Social and Economic Modelling NATSEM, 2017).
 </p>
+
+<img src="http://drive.google.com/uc?export=view&id=1lQ60hRT7Y992Yh1DAfPkCL4DPxG4Ha0f" alt="Stakeholder - People living with Dementia and their social sub-system" width="80%" align="center"><strong>Stakeholder - People living with Dementia and their social sub-system</strong>
 
 # Process
 Our process is outlined in greater detail within our [design portfolio](https://github.com/deco3500-2018/glacier/blob/master/Campfire%20Portfolio.pdf)
