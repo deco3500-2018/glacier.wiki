@@ -16,10 +16,10 @@ Participants were recruited from within the team’s broad networks and prepare 
 We have scheduled a face-to-face meeting with each participant (or someone who was elected to represent the household), prior to the study to discuss the tools they will be using, answer any questions they may have, and get them ready to log.
 </p>
 
+### Participant Information Sheet
+
 ***
 <blockquote>
-
-## Participant Information Sheet
 #### Project
 
 <p align="justify">
