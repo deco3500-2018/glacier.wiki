@@ -1,7 +1,7 @@
 # Summary: 
 This prototype uses YouTube for it's music library. It stores song data, such as name, artist and YouTube URL, in a central database. Each song is assigned to a user, and only that user is able to add or remove it from the playlist. The player takes data from the database and uses it to add playlist songs to page. 
  
-**Branch Location:** currently located on the master branch. 
+**Location:** master; campfire-mp3
 
 Go to: [Database](#database) 
  | [Player.php](#playerphp) 
