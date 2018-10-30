@@ -154,9 +154,9 @@ We believe that in following the above steps (or a suitable variation of it) wil
 <p align="justify">
 <em>Team allocation of tasks</em></p>
 
-* Nate - digital prototype coding/build, contextual inquiry research, user testing, writing & proofing
-* India - cardboard build, contextual inquiry research, user research protocols, user testing, writing & proofing
-* Gladys - physical wood build, user research protocols, contextual inquiry research, user testing, writing & proofing
-* Tiril - Spotify research
+* Nate - Digital prototype coding/build, contextual inquiry research, user testing, writing & proofing
+* India - Cardboard build, contextual inquiry research, user research protocols, user testing, writing & proofing
+* Gladys - Physical wood build, user research protocols, contextual inquiry research, user testing, writing & proofing
+* Tiril - Spotify research, digital prototype coding/build
 
 </p>
