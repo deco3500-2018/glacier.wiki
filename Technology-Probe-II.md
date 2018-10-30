@@ -1,4 +1,5 @@
-# Summary
+# Preliminary Experience Testing
+## Summary
 
 Two tests with separate groups in order to test the validity of a "music-sharing" experience. The central question of the testing procedure was "How do people react to listening to each other’s music?" The testing confirmed that a communal playlist had potential as a tool for experience-sharing with participants from different backgrounds and age-groups. 
 
