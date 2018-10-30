@@ -61,7 +61,18 @@ Throughout this diary study, we will be asking you to observe and record things 
 If you require any additional information about our research, we will be able to discuss any questions you may have. The entire team greatly appreciate your help and cooperation in this research. 
 </p>
 
+#### Diary Questions
+
+* Please describe where you are writing this from right now? Feel free to include a picture
+
+
+* Please use this diary to record any additional thoughts or feelings about this activity. Feel free to write or draw in the space below.
+
+
+* Is there anything else you would like to share about your interactions around the household?
+
 </blockquote>
+
 
 ***
 
@@ -69,6 +80,26 @@ If you require any additional information about our research, we will be able to
 <p align="justify">
 To support effective activity logging we have provided a clear question framework designed to elicit specific information while remaining open to natural feedback. In-Situ logging of mood or emotions were prompted by SMS text notifications 5 times per day.
 </p>
+
+***
+
+<blockquote>
+
+#### Experience Sampling Questions
+
+* Hi, it’s Team Glacier checking in! In your reply, can you please describe where you are writing this from? Feel free to include a picture P.S. don’t forget to include an emoji showing how you feel right now
+* Hi, it’s Team Glacier checking in! Can you describe the interactions you had while deciding on the song? P.S. don’t forget to send an emoji showing how you feel right now
+* Hi, it’s Team Glacier checking in! How many songs have you added to the playlist by this time of the day? P.S. don’t forget to send an emoji showing how you feel right now
+* Hi, it’s Team Glacier checking in! How did making the playlist make you feel? P.S. don’t forget to send an emoji showing how you feel right now
+* Hi, it’s Team Glacier checking in! Let us know what songs you’ve chosen recently and do describe the interactions you had while deciding on the song... P.S. don’t forget to send an emoji showing how you feel right now
+* Hi, it’s Team Glacier checking in! Have you noticed any favourite songs so far? P.S. don’t forget to send an emoji showing how you feel right now
+* Hi, it’s Team Glacier checking in! Is Bill still in his spot? P.S. don’t forget to send an emoji showing how you feel right now
+* Hi, it’s Team Glacier checking in! Is there anything else you would like to share about your interactions around the household? P.S. don’t forget to send an emoji showing how you feel right now
+
+
+</blockquote>
+
+***
 
 ### Post-study reflective focus group interview
 <p align="justify">
