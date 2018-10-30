@@ -16,9 +16,9 @@
 Two software prototypes were developed during this process. One focused on using Spotify APIs and local server controls, while the other focused on using YouTube clips and basic PHP. The YouTube version became the main prototype because it was easier to iterate on and deploy to a public sphere, and the Spotify prototype required more rigorous and time-consuming authentication. 
 </p>
 
-[Spotify Prototype Overview](https://github.com/deco3500-2018/glacier/wiki/Spotify-Prototype-Overview).
+[Spotify Prototype Overview](https://github.com/deco3500-2018/glacier/wiki/Spotify-Prototype-Overview)
 
-[YouTube-MP3 Prototype Overview](https://github.com/deco3500-2018/glacier/wiki/YouTube-Prototype-Overview).  
+[YouTube-MP3 Prototype Overview](https://github.com/deco3500-2018/glacier/wiki/YouTube-Prototype-Overview) 
 
 ### UQ Deployment 
 <p align ="justify">
@@ -58,38 +58,40 @@ Whilst dementia progression cannot be stemmed or reversed, the behavioural and p
 </p>
 
 # Process
-<p align="justify"> Our process is outlined in greater detail within our design portfolio
-[Link to Portfolio](https://github.com/deco3500-2018/glacier/blob/master/Campfire%20Portfolio.pdf)
-</p>
+Our process is outlined in greater detail within our [design portfolio](https://github.com/deco3500-2018/glacier/blob/master/Campfire%20Portfolio.pdf)
+
 
 # User testing
 
 <p align="justify"> Our user testing at the showcase revealed that many users understood the conceptual links between our device and application to people with dementia and their carers. The summary of conversations (semi-structured) are below and analysed in greater detail further on.</p>
 
-<img src="https://i.imgur.com/HnV4zTC.jpg" alt="User testing of Campfire" align="right">
 
 ## Results
+
+</br></br>
+<img src="https://i.imgur.com/HnV4zTC.jpg" alt="User testing of Campfire" align="right" width="40%">
+
 P01 (student participant):
-*Music player box is reminiscent of an old time music box player, the sort with a ballerina inside.
-*Liked the colour coordination.
+* Music player box is reminiscent of an old time music box player, the sort with a ballerina inside.
+* Liked the colour coordination.
  
-P02 (informed expert):*
-*Prompts are essential as you get older, things like names and photos can really help.
-*Curating photos can be a useful activity.
-*Artefacts are better for discussion, reading and naming things can help them last longer in the minds of the person with dementia so labels are very important.
-*Questioned whether you needed to know whose song it is in order to truly engage with the activity, as she thought that the most important part was why the person chose the song.
-*Factoring in questions to ask conversations and places and spaces in photographs too.
-*Overall, said that she really liked the concept and build of the simple music player and told us to look into the example from Bristol for accessibility as their buttons were much bigger.
-*Suggested that we discuss with a researcher at The University of Queensland if we wanted to test at Aveo (a retirement village).
+P02 (informed expert):
+* Prompts are essential as you get older, things like names and photos can really help.
+* Curating photos can be a useful activity.
+* Artefacts are better for discussion, reading and naming things can help them last longer in the minds of the person with dementia so labels are very important.
+* Questioned whether you needed to know whose song it is in order to truly engage with the activity, as she thought that the most important part was why the person chose the song.
+* Factoring in questions to ask conversations and places and spaces in photographs too.
+* Overall, said that she really liked the concept and build of the simple music player and told us to look into the example from Bristol for accessibility as their buttons were much bigger.
+* Suggested that we discuss with a researcher at The University of Queensland if we wanted to test at Aveo (a retirement village).
  
-P03 (industry professional):*
-*Really liked the concept overall and thought it was a simple, novel approach.
-*Thought that it was hard to gauge the success of the product without true user testing with the demographic.
+P03 (industry professional):
+* Really liked the concept overall and thought it was a simple, novel approach.
+* Thought that it was hard to gauge the success of the product without true user testing with the demographic.
  
-P04 (industry professional):*
-*Thought that the integration with the application and main player was done well and liked the theme and branding ("It ties it all together).
-*Thought that user testing would help us moving forward as we might pivot direction with our audience.
-*Suggested we more thoroughly test our design guidelines and accessibility for our product before testing.
+P04 (industry professional):
+* Thought that the integration with the application and main player was done well and liked the theme and branding ("It ties it all together).
+* Thought that user testing would help us moving forward as we might pivot direction with our audience.
+* Suggested we more thoroughly test our design guidelines and accessibility for our product before testing.
 
 ## Analysis
 <p align="justify"> Analysis of the testing session overall indicated that most users understood and could appreciate the purpose and concept as created to test with multi-person/generational households and to later potentially apply learnings to a product developed for people with dementia. Many users did however give general feedback that they thought testing with people with dementia would be an essential next step. Most participants enjoyed the novel and tangible elements of the product, reflecting our own observations during testing of the final prototype with a multi-person/generatinal household, although one expert user did indicate that the button size and functionality would be problematic for our intended true end user or the elderly. Aspects of the digital interface were similarly appreciated, with most participants focusing on the colour coordination and approving of this, however our expert user did also ask whether we needed to list who the song had been chosen by on the screen.</p>
