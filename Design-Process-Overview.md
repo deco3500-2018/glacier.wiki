@@ -102,7 +102,7 @@ Our process is outlined in greater detail within our [design portfolio](https://
 </br></br>
 <img src="https://i.imgur.com/HnV4zTC.jpg" alt="User testing of Campfire" align="right" width="40%">
 
-<p align="justify">
+
 P01 (student participant):
 * Music player box is reminiscent of an old time music box player, the sort with a ballerina inside.
 * Liked the colour coordination.
@@ -125,7 +125,7 @@ P04 (industry professional):
 * Thought that user testing would help us moving forward as we might pivot direction with our audience.
 * Suggested we more thoroughly test our design guidelines and accessibility for our product before testing with the vulnerable population.
 
-</p>
+
 
 ## Analysis
 
