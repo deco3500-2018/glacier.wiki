@@ -42,24 +42,21 @@ For a standard deployment method, visit the [YouTube Web App Quick Deployment Pa
 | ------------- | ------------- | ------------- | ------------- |
 | <img src="http://drive.google.com/uc?export=view&id=1s7TQYuH1uYJnbtANaY7CmWWZKz4_uEZV" alt="Campfire User 1" width="100%" align="center">  | <img src="http://drive.google.com/uc?export=view&id=12n70Q88ATKMqMkA6knOYwv7i2MMYbL2O" alt="Campfire User 2" width="100%" align="center">  | <img src="http://drive.google.com/uc?export=view&id=1ZDbIudILkydpTpIpHMoigzWyzC2PQDDc" alt="Campfire User 3" width="100%" align="center">  | <img src="http://drive.google.com/uc?export=view&id=1kc1tZiohRHu0e9RADdPuUL3l88ikkKTC" alt="Campfire User 4" width="100%" align="center">  |
 
-
 </p>
-
 
 # Summary
 <em>What is the problem space?</em>
+
+<img src="http://drive.google.com/uc?export=view&id=1lQ60hRT7Y992Yh1DAfPkCL4DPxG4Ha0f" alt="Stakeholder - People living with Dementia and their social sub-system" width="35%" align="right">
+
 <p align="justify">
-Dementia is an overarching term for diseases that lead to the decline of mental faculties and that which negatively affects the individual's memory, behaviour, and cognitive abilities. With the shared understanding of perceiving the model of context as an emergent feature of the "everyday, cultural, common-sense understandings of the nature of the social world" (Dourish, 2004), we are focusing our domain research on understanding the **implications of dementia**, as well as the everyday activities of the social sub-system as "it brings to our attention a set of problems about the ways in which context is conceived of in current design practice" and allows us to appreciate "practice as a dynamic process" (Dourish,
+Dementia is an overarching term for diseases that lead to the decline of mental faculties and that which negatively affects the individual's memory, behaviour, and cognitive abilities. With the shared understanding of perceiving the model of context as an emergent feature of the "everyday, cultural, common-sense understandings of the nature of the social world" (Dourish, 2004), we are focusing our domain research on understanding the <em>implications of dementia</em>, as well as the everyday activities of the social sub-system as "it brings to our attention a set of problems about the ways in which context is conceived of in current design practice" and allows us to appreciate "practice as a dynamic process" (Dourish,
 2004).
 </p>
 
 <p align="justify">
 Whilst dementia progression cannot be stemmed or reversed, the behavioural and psychological symptoms can be alleviated, with greater emphasis placed on dementia care. In Australia, about 1.74% of the population are currently living with dementia, and the disease is said to be the "second leading cause of death" (Dementia Australia, 2018). More than ninety percent of People with Dementia (PwD) receive some form of assistance (The National Centre for Social and Economic Modelling NATSEM, 2017).
 </p>
-
-<img src="http://drive.google.com/uc?export=view&id=1lQ60hRT7Y992Yh1DAfPkCL4DPxG4Ha0f" alt="Stakeholder - People living with Dementia and their social sub-system" width="30%" align="center">
-center">
-</br></br><strong>Stakeholder - People living with Dementia and their social sub-system</strong>
 
 # Process
 Our process is outlined in greater detail within our [design portfolio](https://github.com/deco3500-2018/glacier/blob/master/Campfire%20Portfolio.pdf)
@@ -75,6 +72,7 @@ Our process is outlined in greater detail within our [design portfolio](https://
 </br></br>
 <img src="https://i.imgur.com/HnV4zTC.jpg" alt="User testing of Campfire" align="right" width="40%">
 
+<p align="justify">
 P01 (student participant):
 * Music player box is reminiscent of an old time music box player, the sort with a ballerina inside.
 * Liked the colour coordination.
@@ -97,16 +95,21 @@ P04 (industry professional):
 * Thought that user testing would help us moving forward as we might pivot direction with our audience.
 * Suggested we more thoroughly test our design guidelines and accessibility for our product before testing.
 
+</p>
+
 ## Analysis
-<p align="justify"> Analysis of the testing session overall indicated that most users understood and could appreciate the purpose and concept as created to test with multi-person/generational households and to later potentially apply learnings to a product developed for people with dementia. Many users did however give general feedback that they thought testing with people with dementia would be an essential next step. Most participants enjoyed the novel and tangible elements of the product, reflecting our own observations during testing of the final prototype with a multi-person/generational household, although one expert user did indicate that the button size and functionality would be problematic for our intended true end user or the elderly. Aspects of the digital interface were similarly appreciated, with most participants focusing on the colour coordination and approving of this, however our expert user did also ask whether we needed to list who the song had been chosen by on the screen.</p>
+
+<p align="justify"> 
+Analysis of the testing session overall indicated that most users understood and could appreciate the purpose and concept as created to test with multi-person/generational households and to later potentially apply learnings to a product developed for people with dementia. Many users did however give general feedback that they thought testing with people with dementia would be an essential next step. Most participants enjoyed the novel and tangible elements of the product, reflecting our own observations during testing of the final prototype with a multi-person/generational household, although one expert user did indicate that the button size and functionality would be problematic for our intended true end user or the elderly. Aspects of the digital interface were similarly appreciated, with most participants focusing on the colour coordination and approving of this, however our expert user did also ask whether we needed to list who the song had been chosen by on the screen.</p>
 
 <p align="justify"> In terms of observations, we noted that the nature of the showcase made it difficult at times to properly test the multi-person aspect of the device, with our team often having to fill in as a 'second' account user in order to better demonstrate the functionality of the device. However, other than this minor hiccup it was found that most users were able to quickly understand how to load up the page on their mobile phone application and the overwhelming majority of users found that it was incredibly easy to use the physical product itself which is very promising for our team moving forward if we hope to apply these learnings.</p>
 
 ## Iteration/Changes
+
 <p align="justify"> From the feedback provided at Showcase and with our final prototype testing with a large family, accounting also for our observations, we would change the following aspects of the product moving forward:
 * Investigate whether buttons could be redeveloped so as to allow for easier tangible interactions for the elderly and people with dementia
 * Test the removal of user listed on the screen when their song comes up
-* Do a heuristic evaluation of our phone application to test for accessibility or usabilty issues more thoroughly.
+* Do a heuristic evaluation of our phone application to test for accessibility or usability issues more thoroughly.
 
 This would be in tandem with our other steps moving forward, which include:
 * Working more closely with a multi-person/generational household to test the aforementioned steps and develop better functionality and a more closely working product
