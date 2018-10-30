@@ -174,7 +174,22 @@ In fact, when interviewed about their thoughts regarding a particular song that 
 <p>P01: Like a labour, giving birth, tape of music… so it was always gonna be an important part of our lives</p>
 </blockquote>
 
-However, the sentiment was not shared by all household members, as it triggered memories in some parties but not others, likely due to different life experiences and timelines. This is indicative of the possibility of music curation as an intimate, individual experience. However, when curated music is played aloud, it can promote conversation, understanding, and has an overall effect on fostering bonding.
+<p align="justify">However, the sentiment was not shared by all household members, as it triggered memories in some parties but not others, likely due to different life experiences and timelines. This is indicative of the possibility of music curation as an intimate, individual experience. However, when curated music is played aloud, it can promote conversation, understanding, and has an overall effect on fostering bonding.</p>
+
+<p align="justify">Lastly, our study revealed that the main modes of song search, in inter-generational households involved a few common techniques:
+<ul>
+<li>Humming a tune</li>
+<li>Searching partial lyrics</li>
+<li>Browsing genres</li>
+<li>Browsing song recommendations</li>
+</ul></p>
+
+<blockquote>
+<p>P01: Yeah… I was doing that last night. I was searching on YouTube. I guess I’ll think of a genre or a time. So I’ll search by genre, or search for something that’s like that… then I’ll look at the recommendations that come up- and that’s when I sorta’ go “oh that’s right, there’s that and I haven’t listed to it [inaudible]”… Like last night, we’re looking at the stuff from the late ‘60s-early ‘70s that umm garage whatever, psychedelia, and then I thought, “Ah yeah, that reminds me of that band…” so I put that one on, and so I saw the stuff that I’ve never seen before. So that’s been out there in the catalog for 50 years, but it’s new to me… So I try to find new stuff that’s old… even though I’ve got favourites.</p>
+
+<p>P02: So a specific song that you know that you’ve forgotten about? Could you know some of the lyrics but not know all of it? Yeah, on YouTube music, you just type in some of the lyrics and it would give you recommendations based on that… [inaudible] Things relating to it…</p>
+
+</blockquote>
 
 </p>
 
@@ -182,8 +197,9 @@ However, the sentiment was not shared by all household members, as it triggered 
 
 * Curation process should allow users to proceed in the activity as individuals due to the nature of the activity
 * Songs that are on the shared playlist can be randomised by the system to allow for turn-taking
-* Perhaps, using the Gerdner protocol can help facilitate the shared playlist queuing of songs, beyond taking into account the individual's preferences and taste, but also to moderate song choice to promote an overall positive affect (i.e. filter out depressive songs in minor keys, or songs that are aggressive or triggering)
+* Perhaps, using the Gerdner protocol can help facilitate the shared playlist queuing of songs, beyond taking into account the individual's preferences and taste, but also to moderate song choice to promote an overall positive affect (i.e. filter out depressive songs in minor keys, or songs that are aggressive or triggering- e.g. techno, rap, heavy metal)
 * The use of prompts to facilitate user-awareness when a song is played can help initiate reflective activities and support conversations around song choice or memories tied to the song
+* Song searching can be facilitated using non-traditional interaction paradigms such as sound detection or vocalised instruction (e.g. SHAZAM technologies for song recognition through frequency and classification algorithms, as well as speech-to-text technologies and web-crawling advancements)
 
 <img src="http://drive.google.com/uc?export=view&id=108Nr2rUq4uU_ztMD7lx6qI9P1UJcdbf4" alt="Technology probe summary of results" width="100%" align="center">
 
