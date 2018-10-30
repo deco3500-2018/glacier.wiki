@@ -28,7 +28,10 @@
 * [Conference Poster & Promotional Materials](https://github.com/deco3500-2018/glacier/wiki/Design-Process-Overview#conference-poster--promotional-material-)
 
 * [Prototype](https://github.com/deco3500-2018/glacier/wiki/Design-Process-Overview#prototype)
-
+  * [Tech. Probe I](https://github.com/deco3500-2018/glacier/wiki/Technology-Probe-I)
+  * [Tech. Probe II](https://github.com/deco3500-2018/glacier/wiki/Technology-Probe-II)
+  * [Tech. Probe III](https://github.com/deco3500-2018/glacier/wiki/Technology-Probe-III)
+  * [Tech. Probe IV](https://github.com/deco3500-2018/glacier/wiki/Technology-Probe-IV)
 * [Summary](https://github.com/deco3500-2018/glacier/wiki/Design-Process-Overview#summary)
 
 * [Team Glacier](https://github.com/deco3500-2018/glacier/wiki/Design-Process-Overview#team-glacier-)
