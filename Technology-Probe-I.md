@@ -1,6 +1,6 @@
 ### Research Aim
 <p align="justify">
-The study sought to collect qualitative data about individual’s experiences over time. The data was self-reported in-situ over a two-day period by participants from the team’s network of friends and family with multi-generational households.
+The study sought to collect qualitative data about individual’s experiences over time, given the loudspeaker and the freedom to choose a platform for curating a shared playlist. The data was self-reported in-situ over a two-day period by participants from the team’s network of friends and family with multi-generational households.
 </p>
 
 ### Planning and Preparation
@@ -191,6 +191,7 @@ In fact, when interviewed about their thoughts regarding a particular song that 
 
 </blockquote>
 
+The study suggests that in addition to the above findings, the interface has to be tangible (perhaps, bulky even) to remind the social actors of its affordances and the activities associated with the material. As such, the shared music playlist is probably best implemented alongside a tangible computing framework, to allow users to engage in shared reminiscence activities, aided by materiality.
 </p>
 
 ### Design Implications
