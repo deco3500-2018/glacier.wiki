@@ -152,9 +152,9 @@ The presence of dominant personalities was also observed during the study, which
 
 Participants tend to pick classic or older songs when using a shared playlist, citing reasons that they "can generate a special feeling no matter how many times you [have] listen[ed] to it". The use of music to facilitate reflective exercises such as reminiscence activities has been cited extensively in literature, and this study does not prove otherwise. In fact, when interviewed about their thoughts regarding a particular song that has importance for the household, the following response followed:
 <blockquote>
-"P01: we had a tape- like a labour… </br>
-P03: Relaxation… </br>
-P01: Like a labour, giving birth, tape of music… so it was always gonna be an important part of our lives"
+<p>"P01: we had a tape- like a labour… </p></br>
+<p>P03: Relaxation… </p></br>
+<p>P01: Like a labour, giving birth, tape of music… so it was always gonna be an important part of our lives"</p>
 </blockquote>
 
 </p>
