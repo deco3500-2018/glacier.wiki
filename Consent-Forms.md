@@ -6,4 +6,4 @@
 
 ![Imgur](https://i.imgur.com/gCJfok1.jpg?2)
 
-![Imgur](https://i.imgur.com/GkkKFYq.jpg?1)
+![Imgur](https://i.imgur.com/GkkKFYq.jpg?2)
