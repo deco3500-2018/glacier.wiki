@@ -147,7 +147,8 @@ Each household participating was supplied with a speaker with which they can use
 ### Results
 <img src="http://drive.google.com/uc?export=view&id=108Nr2rUq4uU_ztMD7lx6qI9P1UJcdbf4" alt="Technology probe summary of results" width="100%" align="center">
 
-[Link to raw data and consent forms](https://drive.google.com/open?id=1QaHd-Nux34xRdw9-U8Guz_Q2RSfzS0ZD)
+[Link to raw data](https://drive.google.com/open?id=1QaHd-Nux34xRdw9-U8Guz_Q2RSfzS0ZD)
+Signed consent forms contain sensitive information so it is not available on here publicly (available on request).
 
 <p align="justify">
 
