@@ -1,6 +1,6 @@
 #### Summary
 
-A family unit was asked to participate in the testing procedure, by choosing one of the 4 user profiles and then selecting a song to share. In this group, there was one middle-aged adult, two teenagers, and one mid-twenties young adult. Following the test, focus group questions were asked, and participants wrote down their responses. 
+<p align="justify">A family unit was asked to participate in the testing procedure, by choosing one of the 4 user profiles and then selecting a song to share. In this group, there was one middle-aged adult, two teenagers, and one mid-twenties young adult. Following the test, focus group questions were asked, and participants wrote down their responses.</p>
 
 #### Observations
 * 3/4 Participants sang songs together, if they knew them 
