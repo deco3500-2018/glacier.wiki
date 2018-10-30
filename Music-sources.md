@@ -2,11 +2,11 @@
 
 <p>
 
-8_28??
+8_28 by Lecrae retrieved from YouTube (https://www.youtube.com/watch?v=KPXV-VWcEAY). Last accessed 22/10/2018
 
 Chainbreaker by Zach Williams retrieved from YouTube (https://www.youtube.com/watch?v=JGYjKR69M6U). Last accessed 22/10/2018
 
-Cherryblossom by X retrieved from YouTube (URL). Last accessed 22/10/2018
+Cherryblossom by HorrorShow retrieved from YouTube (https://www.youtube.com/watch?v=AbhVMGVCdpo). Last accessed 22/10/2018
 
 Claire De Lune by Claude Debussy retrieved from YouTube (https://www.youtube.com/watch?v=CvFH_6DNRCY). Last accessed 22/10/2018
 
@@ -16,17 +16,17 @@ Despacito by Luis Fonsi retrieved from YouTube (https://www.youtube.com/watch?v=
 
 Do I Wanna Know? By Arctic Monkeys retrieved from YouTube (https://www.youtube.com/watch?v=bpOSxM0rNPM). Last accessed 22/10/2018
 
-Follow Me by X retrieved from YouTube (URL). Last accessed 22/10/2018
+Follow Me by Shonlock retrieved from YouTube (https://www.youtube.com/watch?v=lFacNjQrtL4). Last accessed 22/10/2018
 
-Girls Like You by X retrieved from YouTube (URL). Last accessed 22/10/2018
+Girls Like You by Maroon 5 retrieved from YouTube (https://www.youtube.com/watch?v=aJOTlE1K90k). Last accessed 22/10/2018
 
-Heart of Glass by Blondie retrieved from YouTube (URL). Last accessed 22/10/2018
+Heart of Glass by Blondie retrieved from YouTube (https://www.youtube.com/watch?v=WGU_4-5RaxU). Last accessed 22/10/2018
 
-HeyYa by OutKast retrieved from YouTube (URL). Last accessed 22/10/2018
+HeyYa! by OutKast retrieved from YouTube (https://www.youtube.com/watch?v=PWgvGjAhvIw). Last accessed 22/10/2018
 
-HummingHouse by X retrieved from YouTube (URL). Last accessed 22/10/2018
+Great Divide by Humming House retrieved from YouTube (https://www.youtube.com/watch?v=hNneZWboVIo). Last accessed 22/10/2018
 
-I Got You, Babe by Sonny and Cher retrieved from YouTube (URL). Last accessed 22/10/2018
+I Got You, Babe by Sonny and Cher retrieved from YouTube (https://www.youtube.com/watch?v=80QHRTQ3Kmw). Last accessed 22/10/2018
 
 Look What You Made Me Do by Taylor Swift retrieved from YouTube (https://www.youtube.com/watch?v=3tmd-ClpJxA). Last accessed 22/10/2018
 
@@ -40,13 +40,11 @@ Parallel Line by Keith Urban retrieved from YouTube (https://www.youtube.com/wat
 
 Perfect by Ed Sheeran retrieved from YouTube (https://www.youtube.com/watch?v=2Vv-BfVoq4g). Last accessed 22/10/2018
 
-See You Again by X retrieved from YouTube (URL). Last accessed 22/10/2018
+See You Again by Wiz Khalifa retrieved from YouTube (https://www.youtube.com/watch?v=RgKAFK5djSk). Last accessed 22/10/2018
 
 Shake It Off by Taylor Swift retrieved from YouTube (https://www.youtube.com/watch?v=nfWlot6h_JM). Last accessed 22/10/2018
 
 Shape of You by Ed Sheeran retrieved from YouTube (https://www.youtube.com/watch?v=JGwWNGJdvx8). Last accessed 22/10/2018
-
-Steady by Bebe Rexha retrieved from YouTube (https://www.youtube.com/watch?v=cZsCHoder3o). Last accessed 22/10/2018
 
 Texas Time by Keith Urban retrieved from YouTube (https://www.youtube.com/watch?v=XwFUY8RIKdM). Last accessed 22/10/2018
 
