@@ -161,6 +161,12 @@ However, the sentiment was not shared by all household members, as it triggered 
 
 </p>
 
+### Design Implications
+
+* Curation process should allow users to proceed in the activity as individuals due to the nature of the activity
+* Songs that are on the shared playlist can be randomised by the system to allow for turn-taking
+* 
+
 <img src="http://drive.google.com/uc?export=view&id=108Nr2rUq4uU_ztMD7lx6qI9P1UJcdbf4" alt="Technology probe summary of results" width="100%" align="center">
 
 [Link to raw data](https://drive.google.com/open?id=1QaHd-Nux34xRdw9-U8Guz_Q2RSfzS0ZD)
