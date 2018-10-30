@@ -38,4 +38,49 @@ Each household participating was supplied with a speaker with which they can use
 
 ### Results
 <img src="http://drive.google.com/uc?export=view&id=108Nr2rUq4uU_ztMD7lx6qI9P1UJcdbf4" alt="Technology probe summary of results" width="100%" align="center">
+
+<p align="justify">
+
 </p>
+
+
+***
+
+## Participant Information Sheet
+#### Project
+<p align="justify">
+Identifying and understanding the decision-making factors in the curation of a music playlist in a multi-generational household
+</p>
+
+#### About the diary study
+<p align="justify">
+This study seeks to examine the views and opinions of people residing in multi-generational and multi-person households to understand their perceptions of curating a playlist in their home life.
+
+We would like to know more about your interactions with others while curating a playlist through a physical system, and your feelings throughout the day, especially when you are engaging in the activity or are experiencing the effects of it. 
+</p>
+
+#### In particular, we are keen to understand:
+<p align="justify">
+* What factors contribute to a person knowing what song would be suggested as an addition to the playlist?
+* What are some discussion points when the household adds a song to the playlist?
+* Where does such a system exist within the household ecosystem
+* What emotions were present during the negotiation?
+* What factors contribute to making people feel connected or like they are part of an experience that is ongoing in a household?
+* What emotions were evoked during the playing of a song?
+* Whether technology plays a role within this
+
+Our first correspondence will include interviews questions regarding your demographics and subsequent correspondence will include questions relevant to the (i) diary responses we are seeking on the post-it notes. You are encouraged to keep notes of anything you wish to include across the day, including photos of you, your surroundings, or something you find interesting. Your participation will involve answering these questions along with any other observations, thoughts or responses and return them back to us when we come by to collect the system.
+
+You will also be given responsibility of Bill, your speaker system that you will use to play this music throughout the study! Please return Bill in a safe condition and text us if you have any technical issues with Bill throughout the study.
+</p>
+
+#### Your Rights
+<p align="justify">
+Throughout this diary study, we will be asking you to observe and record things about yourself, your environment and your interactions with others. You do not have to record or answer any questions that you are uncomfortable with. Your confidentiality and privacy will be maintained at all times.
+</p>
+
+#### For Further Information
+<p align="justify">
+If you require any additional information about our research, we will be able to discuss any questions you may have. The entire team greatly appreciate your help and cooperation in this research. 
+</p>
+
