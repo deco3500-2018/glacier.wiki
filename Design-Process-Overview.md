@@ -93,7 +93,7 @@ P03 (industry professional):
 P04 (industry professional):
 * Thought that the integration with the application and main player was done well and liked the theme and branding ("It ties it all together).
 * Thought that user testing would help us moving forward as we might pivot direction with our audience.
-* Suggested we more thoroughly test our design guidelines and accessibility for our product before testing.
+* Suggested we more thoroughly test our design guidelines and accessibility for our product before testing with the vulnerable population.
 
 </p>
 
@@ -106,7 +106,9 @@ Analysis of the testing session overall indicated that most users understood and
 
 ## Iteration/Changes
 
-<p align="justify"> From the feedback provided at Showcase and with our final prototype testing with a large family, accounting also for our observations, we would change the following aspects of the product moving forward:
+<p align="justify"> 
+From the feedback provided at Showcase and with our final prototype testing with a large family, accounting also for our observations, we would change the following aspects of the product moving forward:
+
 * Investigate whether buttons could be redeveloped so as to allow for easier tangible interactions for the elderly and people with dementia
 * Test the removal of user listed on the screen when their song comes up
 * Do a heuristic evaluation of our phone application to test for accessibility or usability issues more thoroughly.
@@ -121,7 +123,10 @@ We believe that in following the above steps (or a suitable variation of it) wil
 # Team Glacier <img src="http://drive.google.com/uc?export=view&id=12sjlZ6w9ZnHw1xcyiO0GUscfp7qK94o8" height="90" alt="Team Glacier Logo" align="right">
 <p align="justify">
 <em>Team allocation of tasks</em></p>
+
 * Nate - digital prototype coding/build, research, user testing
 * India - carboard build, research, user testing
 * Gladys - physical wood build, research, writing & proofing
 * Tiril - Spotify research
+
+</p>
