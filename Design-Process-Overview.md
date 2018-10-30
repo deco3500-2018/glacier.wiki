@@ -57,7 +57,7 @@ Dementia is an overarching term for diseases that lead to the decline of mental 
 Whilst dementia progression cannot be stemmed or reversed, the behavioural and psychological symptoms can be alleviated, with greater emphasis placed on dementia care. In Australia, about 1.74% of the population are currently living with dementia, and the disease is said to be the "second leading cause of death" (Dementia Australia, 2018). More than ninety percent of People with Dementia (PwD) receive some form of assistance (The National Centre for Social and Economic Modelling NATSEM, 2017).
 </p>
 
-<img src="http://drive.google.com/uc?export=view&id=1lQ60hRT7Y992Yh1DAfPkCL4DPxG4Ha0f" alt="Stakeholder - People living with Dementia and their social sub-system" width="80%" align="center"><strong>Stakeholder - People living with Dementia and their social sub-system</strong>
+<img src="http://drive.google.com/uc?export=view&id=1lQ60hRT7Y992Yh1DAfPkCL4DPxG4Ha0f" alt="Stakeholder - People living with Dementia and their social sub-system" width="30%" align="center"><strong>Stakeholder - People living with Dementia and their social sub-system</strong>
 
 # Process
 Our process is outlined in greater detail within our [design portfolio](https://github.com/deco3500-2018/glacier/blob/master/Campfire%20Portfolio.pdf)
