@@ -24,11 +24,14 @@ _Post-study reflective focus group interview_
 After the study we will evaluate all the information provided by each participant and conduct a follow-up interview to discuss logs in detail. During this interview we may ask probing questions to uncover specific details needed to complete the story. We will also ask for feedback from the participant about their experience participating in the study, so we can adjust our processes for the next time.
 </p>
 
-_Data Analysis_
+_Rationale for Collection of Aforementioned Data_
 <p align="justify">
 This study will help us evaluate how participants perceived the negotiation aspect of the music curation process and take note of any ambient feelings that had arisen over time, and what factors may influence these thoughts or feelings. 
 </p>
-Materials. Each household participating will be supplied with a speaker with which they can use to play music in the house periodically throughout the day as well as a diary which they can opt to use to write more on should they wish to note further observations.
 
-<img src="http://drive.google.com/uc?export=view&id=108Nr2rUq4uU_ztMD7lx6qI9P1UJcdbf4" alt="Technology probe summary of results" width="80%" align="center">
+_Materials_ 
+Each household participating was supplied with a speaker with which they can use to play music in the house periodically throughout the day as well as a diary which they can opt to use to write more on should they wish to note further observations.
+
+_Results_
+<img src="http://drive.google.com/uc?export=view&id=108Nr2rUq4uU_ztMD7lx6qI9P1UJcdbf4" alt="Technology probe summary of results" width="100%" align="center">
 </p>
