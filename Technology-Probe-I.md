@@ -153,15 +153,20 @@ The presence of dominant personalities was also observed during the study, which
 </p>
 
 <p align="justify">
-Participants tend to pick classic or older songs when using a shared playlist, citing reasons that they "can generate a special feeling no matter how many times you [have] listen[ed] to it". The use of music to facilitate reflective exercises such as reminiscence activities has been cited extensively in literature, and this study does not prove otherwise. In fact, when interviewed about their thoughts regarding a particular song that has importance for the household, the following response followed:
+Participants tend to pick classic or older songs when using a shared playlist, citing reasons that they "can generate a special feeling no matter how many times you [have] listen[ed] to it (P04)". The use of music to facilitate reflective exercises such as reminiscence activities has been cited extensively in literature, and this study does not prove otherwise. 
 
 <blockquote>
-<p>"P01: we had a tape- like a labour… </p></br>
+P01: Certain songs stand out… and it reminds you of a place where you were in your life, and where you were living, and you know, how old you were, and who is in the house at the time- children, yeah… what their ages were and everything…</blockquote>
+
+In fact, when interviewed about their thoughts regarding a particular song that has importance for the household, the following response followed:
+
+<blockquote>
+<p>P01: we had a tape- like a labour… </p></br>
 <p>P03: Relaxation… </p></br>
-<p>P01: Like a labour, giving birth, tape of music… so it was always gonna be an important part of our lives"</p>
+<p>P01: Like a labour, giving birth, tape of music… so it was always gonna be an important part of our lives</p>
 </blockquote>
 
-However, the sentiment was not shared by all household members, as it triggered memories in some parties but not others. This is indicative of the possibility of music curation as an intimate, individual experience. However, when curated music is played aloud, it can promote conversation.
+However, the sentiment was not shared by all household members, as it triggered memories in some parties but not others, likely due to different life experiences and timelines. This is indicative of the possibility of music curation as an intimate, individual experience. However, when curated music is played aloud, it can promote conversation, understanding, and has an overall effect on fostering bonding.
 
 </p>
 
@@ -170,7 +175,7 @@ However, the sentiment was not shared by all household members, as it triggered 
 * Curation process should allow users to proceed in the activity as individuals due to the nature of the activity
 * Songs that are on the shared playlist can be randomised by the system to allow for turn-taking
 * Perhaps, using the Gerdner protocol can help facilitate the shared playlist queuing of songs, beyond taking into account the individual's preferences and taste, but also to moderate song choice to promote an overall positive affect (i.e. filter out depressive songs in minor keys, or songs that are aggressive or triggering)
-* The use of prompts to facilitate user-awareness when a song is played can help initiate conversations about song choice or memories tied to the song
+* The use of prompts to facilitate user-awareness when a song is played can help initiate reflective activities and support conversations around song choice or memories tied to the song
 
 <img src="http://drive.google.com/uc?export=view&id=108Nr2rUq4uU_ztMD7lx6qI9P1UJcdbf4" alt="Technology probe summary of results" width="100%" align="center">
 
