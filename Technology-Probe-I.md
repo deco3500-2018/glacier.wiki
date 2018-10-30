@@ -150,7 +150,13 @@ Participants found the use of a shared playlist and the use of a communal speake
 
 The presence of dominant personalities was also observed during the study, which led to the need to design for turn-taking, to facilitate the impression of a shared experience when using such technologies (groupware). Additionally, the use of a 'smart' or responsive playlist which detects user presence in the vicinity may help promote more natural engagement. The queuing and 'un-queuing' of songs in the shared playlist may provide greater flexibility to song choice in a shared situation.
 
-Participants tended to pick classic or older songs when using a shared playlist, citing reasons that they "can generate a special feeling no matter how many times you [have] listen[ed] to it".
+Participants tend to pick classic or older songs when using a shared playlist, citing reasons that they "can generate a special feeling no matter how many times you [have] listen[ed] to it". The use of music to facilitate reflective exercises such as reminiscence activities has been cited extensively in literature, and this study does not prove otherwise. In fact, when interviewed about their thoughts regarding a particular song that has importance for the household, the following response followed:
+<blockquote>
+"P01: we had a tape- like a labour… </br>
+P03: Relaxation… </br>
+P01: Like a labour, giving birth, tape of music… so it was always gonna be an important part of our lives"
+</blockquote>
+
 </p>
 
 <img src="http://drive.google.com/uc?export=view&id=108Nr2rUq4uU_ztMD7lx6qI9P1UJcdbf4" alt="Technology probe summary of results" width="100%" align="center">
