@@ -1,5 +1,5 @@
-# Preliminary Experience Testing
-## Summary
+### Preliminary Experience Testing
+#### Summary
 
 Two tests with separate groups in order to test the validity of a "music-sharing" experience. The central question of the testing procedure was "How do people react to listening to each other’s music?" The testing confirmed that a communal playlist had potential as a tool for experience-sharing with participants from different backgrounds and age-groups. 
 
@@ -7,15 +7,15 @@ Two tests with separate groups in order to test the validity of a "music-sharing
 
 Go to: [4.10.18 results](#41018) | [11.10.18 results](#111018)
 
-## Procedure
-### Testing 
+#### Procedure
+##### Testing 
 1. Inform participants, acquire consent
 1. Send out a google form to collect songs 
 1. Create YouTube playlist from songs 
 1. Get the group together and play the music. 
 > As a tester, inform users who’s song is being played
 
-### Questions
+##### Questions
 
 _These questions were used as a basis for for discussion_
 
@@ -23,9 +23,9 @@ _These questions were used as a basis for for discussion_
 * Would you pick different songs if you knew different people were going to be listening? Why?
 * What did you think about listening to other people’s music? Did you ever want to change someone else’s song? 
 
-## Results
+#### Results
 _Results are based on observations, and significant points from the discussion_
-### 4.10.18
+##### 4.10.18
 
 _A group of peers, aged 18 - 25. No family connections_
 
@@ -35,7 +35,7 @@ _A group of peers, aged 18 - 25. No family connections_
     * "I chose some songs that I knew people would like." 
 * Participants sang together for one song -- everyone knew it. 
 
-### 11.10.18
+##### 11.10.18
 
 _A family unit. Parents aged 50~, children aged 18 - 21_
 
