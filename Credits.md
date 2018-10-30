@@ -1,4 +1,4 @@
-## Design resources used
+## Design Resources that were used
 
 <p>
 Care by Freepik retrieved from Flaticon (https://www.flaticon.com/free-icon/care_375279#term=care&page=1&position=10). Last accessed 20/10/2018
