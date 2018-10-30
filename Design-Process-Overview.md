@@ -22,7 +22,7 @@ Two software prototypes were developed during this process. One focused on using
 
 ### UQ Deployment 
 <p align ="justify">
-For the purposes of testing, the prototype was placed onto a UQ Zone for public testing. These instructions cover the steps required for the process. 
+For the purposes of testing, the prototype was placed onto a UQ Zone for public access. These instructions cover the steps required for the process. 
 
 With a UQ account: 
 
