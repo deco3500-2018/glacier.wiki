@@ -1,5 +1,5 @@
 _Research Through Design_
-## Research Aim
+### Research Aim
 <p align="justify">
 The study sought to collect qualitative data about individual’s experiences over time. The data was self-reported in-situ over a two-day period by participants from the team’s network of friends and family with multi-generational households.
 </p>
