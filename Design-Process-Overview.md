@@ -60,7 +60,18 @@ Whilst dementia progression cannot be stemmed or reversed, the behavioural and p
 
 # Process
 Our process is outlined in greater detail within our [design portfolio](https://github.com/deco3500-2018/glacier/blob/master/Campfire%20Portfolio.pdf)
+1. **Contextual inquiry and domain research** - established a space for positive experiences between carers and PwD.
+1. **Early Ideation** - Concluded that our prototype would use music in some form in order to accomplish this goal, with design guidelines set up in relation to our domain to support this.
+1. **Technology Probe 1** - A music system was set up in a household and used by the family for a period of days. [Technology Probe I](https://github.com/deco3500-2018/glacier/wiki/Technology-Probe-I)
+1. **Ideation 2** - Analysed TP1 results, concluded that a shared-music player, where participants all contribute to the music being played, was a viable design direction.
+1. **Technology Probe 2** - Found that there were specific expectations for a music player, and that it can be used to encourage sociability. [Technology Probe II](https://github.com/deco3500-2018/glacier/wiki/Technology-Probe-II)
+1. **Development** - started working on two software prototypes, that used Spotify and YouTube libraries respectively. Switched focus to the YouTube prototype.
+1. **Prototype Build** - Used a MakeyMakey and laser cut cardboard to create a physical interface
+1. **User Testing** - Tested the prototype several times. Tech Probe 3 used the YouTube Prototype and looked at user interactions with a central playlist. Highlighted other ways the system could be used. Tech Probe 4 investigated user interactions with a physical interface. Concluded that a physical interface should enhance the minimum expected features of a music player. It should not detract from them. 
 
+    [Technology Probe III](https://github.com/deco3500-2018/glacier/wiki/Technology-Probe-III). [Technology Probe IV]()
+
+9. **Development** - Iterated the physical interface and structural material from cardboard to wood. Focus on making buttons user-friendly according to our PwD design guidelines.
 
 # User testing
 
