@@ -17,9 +17,11 @@ We have scheduled a face-to-face meeting with each participant (or someone who w
 </p>
 
 ***
-> >
+<blockquote>
+
 ## Participant Information Sheet
 #### Project
+
 <p align="justify">
 Identifying and understanding the decision-making factors in the curation of a music playlist in a multi-generational household
 </p>
@@ -58,7 +60,9 @@ Throughout this diary study, we will be asking you to observe and record things 
 <p align="justify">
 If you require any additional information about our research, we will be able to discuss any questions you may have. The entire team greatly appreciate your help and cooperation in this research. 
 </p>
-> >
+
+</blockquote>
+
 ***
 
 ### Logging period 
