@@ -2,8 +2,6 @@
 
 A family unit was asked to participate in the testing procedure, by choosing one of the 4 user profiles and then selecting a song to share. In this group, there was one middle-aged adult, two teenagers, and one mid-twenties young adult. Following the test, focus group questions were asked, and participants wrote down their responses. 
 
-[Consent Forms](https://github.com/deco3500-2018/glacier/wiki/Consent-Forms)
-
 ### Observations
 * 3/4 Participants sang songs together, if they knew them 
 * The older participants did not participate in the singing
@@ -42,3 +40,5 @@ A family unit was asked to participate in the testing procedure, by choosing one
 * Colour-coding/identifying who selected a given song was a good tool for communication 
 * Their experience: they picked out popular/known music (since their own choices were not there).
 
+***
+Signed consent forms contain sensitive information so it is not available on here publicly (available on request).
