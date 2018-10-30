@@ -1,4 +1,3 @@
-_Research Through Design_
 ### Research Aim
 <p align="justify">
 The study sought to collect qualitative data about individual’s experiences over time. The data was self-reported in-situ over a two-day period by participants from the team’s network of friends and family with multi-generational households.
@@ -157,6 +156,7 @@ Participants tend to pick classic or older songs when using a shared playlist, c
 <p>P01: Like a labour, giving birth, tape of music… so it was always gonna be an important part of our lives"</p>
 </blockquote>
 
+However, the sentiment was not shared by all household members, as it triggered memories in some parties but not others. This is indicative of the possibility of music curation as an intimate, individual experience. However, when curated music is played aloud, it can promote conversation.
 </p>
 
 <img src="http://drive.google.com/uc?export=view&id=108Nr2rUq4uU_ztMD7lx6qI9P1UJcdbf4" alt="Technology probe summary of results" width="100%" align="center">
