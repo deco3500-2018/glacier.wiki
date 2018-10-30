@@ -33,8 +33,8 @@
 
 * [Team Glacier](https://github.com/deco3500-2018/glacier/wiki/Design-Process-Overview#team-glacier-)
 
-[Music used](https://github.com/deco3500-2018/glacier/wiki/Music-sources)
+[Music Used](https://github.com/deco3500-2018/glacier/wiki/Music-sources)
 
-[Design resources](https://github.com/deco3500-2018/glacier/wiki/Design-resources)
+[Design Resources](https://github.com/deco3500-2018/glacier/wiki/Credits)
 
 [References](https://github.com/deco3500-2018/glacier/wiki/Proposal#references)
