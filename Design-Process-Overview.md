@@ -6,13 +6,15 @@
 </p>
 
 # Prototype
-## Hardware
-<p align="justify">
-<em>Something's brewing! Watch this space for future updates.</em>
+## Concept
+<p align ="justify">
+Campfire is a digital music system that senses proximity to curate music playlists from songs submitted by users and plays them at random to make collaborative song playlists fun, engaging and easy. Comprised of a physical music player and connected to partner mobile applications, we hope to one day make Campfire a music tool to assist People with Dementia (PwD) as they connect with their family and friends. 
 </p>
 
-## Software
+## Development
 <p align="justify">
+Prototypes have been implemented with a focus on the music-sharing experience. This means that proximity and music-library technology has not been focused on, and has instead been supplemented by simpler methods. 
+
 Two software prototypes were developed during this process. One focused on using Spotify APIs and local server controls, while the other focused on using YouTube clips and basic PHP. The YouTube version became the main prototype because it was easier to iterate on and deploy to a public sphere, and the Spotify prototype required more rigorous and time-consuming authentication. 
 </p>
 
@@ -35,7 +37,7 @@ With a UQ account:
 
 For a standard deployment method, visit the [YouTube Web App Quick Deployment Page](https://github.com/deco3500-2018/glacier/wiki/YouTube-Web-App-Quick-Deployment).
 
-### Campfire alpha version 
+## Campfire alpha version 
 #### Player
 [Link to Player.php web interface](https://glacier.uqcloud.net/campfire-mp3/public/player.php) 
 
