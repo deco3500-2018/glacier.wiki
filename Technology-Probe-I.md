@@ -86,18 +86,7 @@ Throughout this diary study, we will be asking you to observe and record things 
 If you require any additional information about our research, we will be able to discuss any questions you may have. The entire team greatly appreciate your help and cooperation in this research. 
 </p>
 
-#### Diary Questions
-
-* Please describe where you are writing this from right now? Feel free to include a picture
-
-
-* Please use this diary to record any additional thoughts or feelings about this activity. Feel free to write or draw in the space below.
-
-
-* Is there anything else you would like to share about your interactions around the household?
-
 </blockquote>
-
 
 ***
 
@@ -109,6 +98,20 @@ To support effective activity logging we have provided a clear question framewor
 ***
 
 <blockquote>
+
+#### Diary Questions
+
+* Please describe where you are writing this from right now? Feel free to include a picture
+
+</br></br></br>
+
+* Please use this diary to record any additional thoughts or feelings about this activity. Feel free to write or draw in the space below.
+
+</br></br></br>
+
+* Is there anything else you would like to share about your interactions around the household?
+
+</br></br></br>
 
 #### Experience Sampling Questions
 
