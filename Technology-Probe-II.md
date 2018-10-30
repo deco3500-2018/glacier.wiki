@@ -23,7 +23,6 @@ _These questions were used as a basis for for discussion_
 * Would you pick different songs if you knew different people were going to be listening? Why?
 * What did you think about listening to other people’s music? Did you ever want to change someone else’s song? 
 
-[Consent Forms](https://github.com/deco3500-2018/glacier/wiki/Consent-Forms)
 ## Results
 _Results are based on observations, and significant points from the discussion_
 ### 4.10.18
@@ -44,5 +43,8 @@ _A family unit. Parents aged 50~, children aged 18 - 21_
 * "I picked music to annoy you," - parent, referring to children
 * One parent struggled with picking music under pressure
 * "A surprisingly communal experience." 
+
+***
+Signed consent forms contain sensitive information so it is not available on here publicly (available on request).
 
 
